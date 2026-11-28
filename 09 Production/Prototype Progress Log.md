@@ -27,6 +27,20 @@ Living log for Godot `oz/` vs this vault. Agents append dated bullets; do not de
 | **`P1.5 → P12.5`** | **NEXT CARBON CYCLE:** True 2026 visual/shader/lighting leap (SSS skin, velvet/tin PBR, volumetric fog, SSAO/SSIL), 15-min-per-act world density, optional OpenXR VR | **READY TO START** | [[Gemini 4 Carbon - P1.5 to P12.5 Master Plan]] |
 | `P1.6 → P12.6` | Post-P12.5 retail polish, voice acting / ElevenLabs pack, final certification & Steam/console packaging | **PLANNED** | *To be drafted after P12.5* |
 
+## 2026-11-28 — Post-P12.4 Playtest Polish Pass 5: Glinda/All-Level Dialogue Progression, Synchronized Party Walk/Run Gaits, Multi-Console Alignment, Natural Dorothy Dialogue Arms & 9-Level Chronological Narrative Sync
+
+- **Glinda's Court & All-Level Dialogue `E` Progression (`systems/party_manager.gd`, `glinda_court.gd`, `china_country.gd`, `kalidah_wilds.gd`, `homecoming.gd`):**
+  - Tightened NPC front-arc staging radius to `3.15m` and added active-conversation guards (`_glinda_line > 0`, `_princess_idx > 0`, `_counsel_idx > 0`, `_aunt_line > 0`) so pressing `E` or Gamepad East always advances every dialogue cleanly across all levels.
+- **Synchronized Party Walk/Run Gait (`systems/locomotion_util.gd`, `player_controller.gd`, `scarecrow.gd`, `tinman.gd`, `lion.gd`, `toto_companion.gd`):**
+  - Added `Locomotion.is_party_running()` (4-way double-tap, `Shift`, PS5/Xbox/Switch `L3` toggle, `L2`/`LT`/`ZL` hold) so all following playable characters automatically run when the active Lead runs and walk when the active Lead walks (outside combat).
+- **Multi-Console Controller Alignment (`locomotion_util.gd`, `toto_companion.gd`, `shop_menu.gd`, `grimoire_menu.gd`, `play_hud.gd`):**
+  - Added `L2`/`LT`/`ZL` sprint hold, Toto gamepad superpowers (`L1`/`R1` cycle, `Triangle`/`Y`/`X` or `R2` cast), Boutique & Grimoire `D-Pad Up/Down` + `L1`/`R1` tab cycling + `Start` close, and `Select`/`Back` Green Spectacles toggle.
+- **Natural Dorothy Dialogue Arms (`actors/dorothy/dorothy_visual.gd`, `player_controller.gd`, `kansas_controller.gd`):**
+  - Suppressed `play_interact()` during active dialogue (`Party.is_dialogue_active()` / visible `DialogueUI`) and fixed `_arm_r.rotation.x` sign (`-1.18` backwards fling → `+0.82` natural forward reach) so Dorothy's arm never flings behind her back when talking or interacting.
+- **9-Level Baum (1900) Chronological Narrative Sync (`regions/munchkinland/landing_square.gd`, `regions/emerald_city/wizard_tower.gd`):**
+  - Updated end-of-Munchkinland narration, objectives, way-markers, and portal arch from *"Poppy Field"* → **The Kalidah Wilds & Great Chasms (Ch. VII)** (L2 → L3a → L3b Poppy Field).
+  - Updated end-of-Emerald-City objectives, compass, prompts, and hourglass transition from *"Glinda's court (L5)"* → **The Fighting Trees & Dainty China Country (Ch. XVIII–XXI)** on the road south to Glinda (L5 → L6a → L6b Glinda's Court → L7 Kansas Homecoming).
+
 ## 2026-11-28 — Post-P12.4 Playtest Polish Pass 4: Universal Dialogue Front-Arc Party Staging & Phase Tracker
 
 - **Universal Dialogue Front-Arc Staging & Zero-Occlusion Camera (`systems/party_manager.gd`, `actors/companions/tinman.gd`, `scarecrow.gd`, `lion.gd`, `toto_companion.gd`):**
