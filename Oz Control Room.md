@@ -8,13 +8,14 @@ tags:
 aliases:
   - Oz Home
   - Control Room
-updated: 2026-11-05
+updated: 2026-11-28
 ---
 
 # Oz Control Room
 
 > **Working title:** *Oz: The Road Home* (TBD)
 > **Logline:** A girl dropped into a beautiful, broken fairy-tale land must borrow courage, heart, and brains from three shattered companions to topple a fraudulent wizard and find her way home.
+> **Current Phase:** Post-**`P12.4`** Polish Complete · **Next Major Gemini 4 Carbon Cycle: `P1.5 → P12.5`** (see [[Prototype Progress Log]] & [[Gemini 4 Carbon - P1.5 to P12.5 Master Plan]])
 
 This vault is the single source of truth for the game: design, world, systems, quests, technical direction, and the production plan. Start here, then follow links.
 

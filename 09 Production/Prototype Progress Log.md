@@ -6,12 +6,43 @@ tags:
   - oz
   - oz/production
   - oz/prototype
-updated: 2026-11-26
+updated: 2026-11-28
 ---
 
 # Prototype Progress Log
 
 Living log for Godot `oz/` vs this vault. Agents append dated bullets; do not delete history.
+
+> [!IMPORTANT] **CURRENT PHASE STATUS (Single Source of Truth)**
+> - **Last Completed Major Carbon Cycle:** **`P1.4 → P12.4`** (Completed 2026-11-26, plus Post-P12.4 Playtest Polish Passes 1–4 through 2026-11-28)
+> - **Current Working Phase:** **Post-`P12.4` Polish & Readiness**
+> - **Next Major Gemini 4 Carbon Cycle:** **`P1.5 → P12.5`** — Blueprint ready in [[Gemini 4 Carbon - P1.5 to P12.5 Master Plan]] (True 2026 PBR/Shader/Volumetric Lighting Leap, 15-min-per-act depth, OpenXR VR roadmap)
+> - **Upcoming Cycle After That:** **`P1.6 → P12.6`**
+
+| Cycle | Scope | Status | Master Plan / Doc |
+| --- | --- | --- | --- |
+| `P1.0 → P12.2` | Core L1–L7 playable spine, party swap, combat, 2026 GUI foundation | **DONE** | [[Retail Completeness Audit & Phase P6-P12 Roadmap]] |
+| `P1.3 → P12.3` | Carbon One-Shot: unified 2026 GUI palette, 360° floor-safe camera, boutique & grimoire overhaul | **DONE** | [[Gemini 4 Carbon - P1.3 to P12.3 One-Shot Master Plan]] |
+| `P1.4 → P12.4` | Carbon Master Iteration: viseme lip-sync + ElevenLabs hook, all-party `Z/X/C` kits, `L3a Kalidah Wilds` & `L6a Dainty China Country`, 16-gore Silk Balloon, Nano Banana Pro icons/portraits, gamepad support, dialogue front-arc staging | **DONE** | [[Gemini 4 Carbon - P1.4 to P12.4 Master Plan]] |
+| **`P1.5 → P12.5`** | **NEXT CARBON CYCLE:** True 2026 visual/shader/lighting leap (SSS skin, velvet/tin PBR, volumetric fog, SSAO/SSIL), 15-min-per-act world density, optional OpenXR VR | **READY TO START** | [[Gemini 4 Carbon - P1.5 to P12.5 Master Plan]] |
+| `P1.6 → P12.6` | Post-P12.5 retail polish, voice acting / ElevenLabs pack, final certification & Steam/console packaging | **PLANNED** | *To be drafted after P12.5* |
+
+## 2026-11-28 — Post-P12.4 Playtest Polish Pass 4: Universal Dialogue Front-Arc Party Staging & Phase Tracker
+
+- **Universal Dialogue Front-Arc Staging & Zero-Occlusion Camera (`systems/party_manager.gd`, `actors/companions/tinman.gd`, `scarecrow.gd`, `lion.gd`, `toto_companion.gd`):**
+  - Added `_stage_party_for_dialogue()` in `Party` so whenever any conversation begins with an NPC (Glinda, Locasta, Wizard of Oz, China Princess, Aunt Em, Uncle Henry, etc.), **all active playable party members** (Dorothy, Toto, Scarecrow, Tin Man, Lion) are automatically arranged in a well-spaced semicircular arc (`4.25m` radius, `28°` spacing) **strictly in front of the NPC's facing direction** (`-global_basis.z`), never behind Glinda or any other NPC.
+  - Clamped the Spyro dialogue camera strictly inside the open stage (`<= 46%` of the gap between speaker and listener) with stature-tuned framing (Toto vs Humanoid vs Giant Wizard) so neither the NPC nor any companion can ever stand between the camera and the speaking character.
+  - Added `Party.is_dialogue_active()` and paused companion follow-AI across Tin Man, Scarecrow, Lion, and Toto during active dialogue so companions remain attentively posed in their front-facing arc for the entire scene.
+- **Canonical Phase Status Tracker (`09 Production/Prototype Progress Log.md`, `Oz Control Room.md`):**
+  - Added a top-level **Current Phase Status** banner & cycle table (`P1.0–P12.2` → `P1.3–P12.3` → `P1.4–P12.4` [DONE] → **`P1.5–P12.5` [NEXT]** → `P1.6–P12.6`) so phase status is always unambiguous.
+
+## 2026-11-26 — Post-P12.4 Playtest Polish Pass 3: 2026 Arcane Hourglass, Poppy Single-Switch, All-Level Forward Facing, Universal Gilded Chain, Fixed Menus & Marquee Chapter Select
+
+- **Magical 2026 Loading Hourglass (`systems/level_transition.gd`):** Upgraded `HourglassCanvas` with celestial halo, counter-rotating astrolabe rune ring, emerald-violet glass bulbs, waist vortex, and 24 sparkling falling gold sand grains.
+- **Poppy Field Single-Switch Randomized Sleep Lead (`regions/poppy/poppy_road.gd`):** Fixed double-switching by choosing randomly once between Scarecrow or Tin Man (`_flesh_switch_done`).
+- **Forward Road Facing & Camera Alignment (`systems/party_manager.gd`, `kalidah_wilds.gd`, `china_country.gd`, `poppy_road.gd`):** Added `Party.face_all_forward(yaw_rad)` so every `+Z` Oz level spawns facing forward down the Yellow Brick Road.
+- **Universal Gilded Chain (`player_controller.gd`, `kalidah_wilds.gd`, `china_country.gd`):** Works on 2+ foes (Twin-Tether), 1 foe (Anchor-Shackle on Giant Spider/Witch/Kalidah), and 0 foes (defensive chain sweep).
+- **Fixed Menu Sizes & Ping-Pong Marquee Chapter Select (`shop_menu.gd`, `grimoire_menu.gd`, `marquee_button.gd`, `title_screen.gd`, `pause_menu.gd`):** Locked Boutique & Grimoire dimensions and added smooth right-to-left ↔ left-to-right ping-pong marquee labels with horizontal scrolling disabled.
 
 ## 2026-11-26 — Neon Playtest Polish Pass: Nano Banana Pro Icons, Multi-Whimsy 2× Strike, PS5/Xbox/Switch Gamepad Support, Whip Ownership/Visibility Rule, Title Resume, Zero-Duplicate F/C Kits, 4-Way Humanized Sprint, Expanded Chapters & P1.5–P12.5 Master Plan
 
