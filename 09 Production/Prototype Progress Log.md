@@ -27,6 +27,16 @@ Living log for Godot `oz/` vs this vault. Agents append dated bullets; do not de
 | **`P1.5 → P12.5`** | **NEXT CARBON CYCLE:** True 2026 visual/shader/lighting leap (SSS skin, velvet/tin PBR, volumetric fog, SSAO/SSIL), 15-min-per-act world density, optional OpenXR VR | **READY TO START** | [[Gemini 4 Carbon - P1.5 to P12.5 Master Plan]] |
 | `P1.6 → P12.6` | Post-P12.5 retail polish, voice acting / ElevenLabs pack, final certification & Steam/console packaging | **PLANNED** | *To be drafted after P12.5* |
 
+## 2026-11-28 — Post-P12.4 Playtest Polish Pass 10: Impassable Kalidah River Gorge & Cliff Walls, Restored Wide Oz Throne-Hall Shot & Natural Death-Curled Spider
+
+- **Impassable Kalidah Wilds River Gorge (`regions/wilds/kalidah_wilds.gd`):**
+  - Replaced the flat brown gap at the Second Chasm with sheer rocky canyon cliff walls, jagged brink boulders, and a shimmering turquoise canyon river with foaming white rapids (`y = -3.6`) across both chasms.
+  - Added a full-width solid `Chasm2ImpassableBarrier` (`114m × 8m`) along the north brink (`z = 35.1`) that blocks crossing until Tin Man chops down the Towering Pine (`_fell_pine_bridge()`), making the tree-bridge puzzle unmistakable and strictly enforced.
+- **Restored Grand Wide Oz Projection Shot (`systems/party_manager.gd`):**
+  - Pulled the Wizard Projection dialogue camera back to `18.8m` (`fov = 54°`) behind the staged party so Dorothy, Scarecrow, Tin Man, Lion, and Toto are visible in the foreground looking up at the full blazing Emerald Projection Head & golden pylons, while preserving close-ups when party members speak.
+- **Natural Spider Death-Curl Above Ground (`regions/south/china_country.gd`):**
+  - Replaced the sideways tip with an authentic spider death-curl: the Giant Forest Spider slumps gently onto the forest floor (`position.y = -0.35`) while all 8 articulated legs curl tightly inward/upward (`±62°`), eliminating all underground leg clipping.
+
 ## 2026-11-28 — Post-P12.4 Playtest Polish Pass 9: Jump-Stomp Vase Smash, Wizard Projection Wide Camera & Party Facing, 2026 Sculpted Wizard, Sideways Dead Spider, Unified Rustic Chicken Coop & Elaborate Kansas Shutter/Cellar
 
 - **Jump-Stomp Vase Smash (`systems/locomotion_util.gd`, `player_controller.gd`, `scarecrow.gd`, `tinman.gd`, `lion.gd`, `toto_companion.gd`):**
