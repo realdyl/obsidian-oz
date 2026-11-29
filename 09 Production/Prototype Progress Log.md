@@ -27,6 +27,14 @@ Living log for Godot `oz/` vs this vault. Agents append dated bullets; do not de
 | **`P1.5 → P12.5`** | **NEXT CARBON CYCLE:** True 2026 visual/shader/lighting leap (SSS skin, velvet/tin PBR, volumetric fog, SSAO/SSIL), 15-min-per-act world density, optional OpenXR VR | **READY TO START** | [[Gemini 4 Carbon - P1.5 to P12.5 Master Plan]] |
 | `P1.6 → P12.6` | Post-P12.5 retail polish, voice acting / ElevenLabs pack, final certification & Steam/console packaging | **PLANNED** | *To be drafted after P12.5* |
 
+## 2026-11-29 — Post-P12.4 Playtest Polish Pass 22: Glinda-Pool Grade PBR Jagged-Rock Gorge (Kalidah Chasm 1) & Natural "Roar" TTS Pronunciation
+
+- **PBR Jagged-Rock Gorge Architecture (`systems/world_kit.gd`, `regions/wilds/kalidah_wilds.gd`, Obsidian Spec):**
+  - Authored architectural design spec [[Kalidah Wilds — Chasm 1 Jagged-Rock Gorge Design]] solving why earlier dark below-rim rocks were hidden behind the north cliff lip.
+  - Built `WorldKit.build_kalidah_jagged_rock_gorge()` with Glinda-Pool grade PBR craftsmanship (`winkie_basalt.jpg` across sunlit pale granite, weathered slate, and deep basalt strata; `yellow_brick.jpg` crumbling road slabs tilting off both rims; glinting amber-quartz crystal veins; emerald forest moss shelves; 28 hero jagged rock teeth rising `+0.18m..+1.05m` visibly above the cliff rim across the road gap; 36 flanking cathedral crag jaws rising `+1.35m..+3.15m`; and dual warm/cool canyon `OmniLight3D` uplighting).
+- **Natural "Roar" TTS Pronunciation (`systems/dialogue_ui.gd`, `regions/wilds/kalidah_wilds.gd`):**
+  - Replaced `"ROOOAR!"` with `"Roar!"` in the Lion's Chasm 1 leap line and added a universal TTS normalizer in `DialogueUI.speak_tts()` so elongated all-caps `"ROOOAR"` / `"ROAR"` is always spoken naturally as `"Roar"` instead of spelled out letter-by-letter.
+
 ## 2026-11-29 — Post-P12.4 Playtest Polish Pass 21: Baum Ch. 7 Jagged-Rock Ditch (Kalidah Chasm 1) & Poppy Field 360° Scarecrow/Tin Man Lion-Lift Vignette
 
 - **Book-Accurate Jagged Rocks Filling Chasm 1 (`regions/wilds/kalidah_wilds.gd`):**
