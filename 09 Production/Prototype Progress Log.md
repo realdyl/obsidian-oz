@@ -27,6 +27,13 @@ Living log for Godot `oz/` vs this vault. Agents append dated bullets; do not de
 | **`P1.5 → P12.5`** | **NEXT CARBON CYCLE:** True 2026 visual/shader/lighting leap (SSS skin, velvet/tin PBR, volumetric fog, SSAO/SSIL), 15-min-per-act world density, optional OpenXR VR | **READY TO START** | [[Gemini 4 Carbon - P1.5 to P12.5 Master Plan]] |
 | `P1.6 → P12.6` | Post-P12.5 retail polish, voice acting / ElevenLabs pack, final certification & Steam/console packaging | **PLANNED** | *To be drafted after P12.5* |
 
+## 2026-11-29 — Post-P12.4 Playtest Polish Pass 19: Fix Kalidah Chasm 1 `E` Debugger Crash & Plan `P1.5 → P12.5` 360° Action Vignettes
+
+- **Fixed Kalidah Chasm 1 `E` Runtime Type Error (`regions/wilds/kalidah_wilds.gd`):**
+  - Fixed `CombatFx.roar_shockwave()` call inside `_perform_lion_chasm_leap()` that was passing `4.6` (`float`) as argument 3 instead of `forward: Vector3` (`Vector3(0.0, 0.0, dir_z), 4.6`), which caused Godot to break into the script debugger ("code mode") when pressing `E` at Chasm 1. Also added a safe distance guard on `_leap_cam.look_at()`.
+- **Planned Full 9-Act Spyro-Style 360° Action Vignettes (`Gemini 4 Carbon - P1.5 to P12.5 Master Plan.md`):**
+  - Added Section 3 detailing 9 act-spanning dynamic 360° action vignettes (`systems/vignette_director.gd`) for the upcoming `P1.5 → P12.5` Carbon cycle.
+
 ## 2026-11-29 — Post-P12.4 Playtest Polish Pass 18: Kalidah Wilds Rocky Abyss (Chasm 1) & Spyro-Style 360° Dynamic Party Sprint-Leap Cutscene
 
 - **Distinct Impassable Chasm 1 ("The Jagged Rocky Abyss") vs. Chasm 2 ("The Raging Turquoise River Gorge") (`regions/wilds/kalidah_wilds.gd`):**

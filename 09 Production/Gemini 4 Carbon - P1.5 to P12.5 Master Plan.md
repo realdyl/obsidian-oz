@@ -47,7 +47,29 @@ Every single one of the **9 playable levels** gets upgraded to a rich, unhurried
 
 ---
 
-## 3. Optional OpenXR VR Support Roadmap (Meta Quest 3 / Apple Vision Pro)
+## 3. Spyro: Year of the Dragon-Style Dynamic 360° Action Vignettes (`P6.5 → P10.5`)
+
+Expanding on the Kalidah Wilds Chasm 1 360° Party Sprint-Leap vignette, build a reusable `systems/vignette_director.gd` to choreograph short (`2–4s`), punchy, zero-cut orbiting 360° set-piece vignettes for every major story & mechanical milestone across all 9 Acts:
+
+1. **L1 · Kansas Farmyard — Cyclone House Lift-Off & Toto Cellar Dash**: Low-angle 360° spiral camera rising with the farmhouse as the prairie spins beneath Dorothy and Toto leaps into her arms.
+2. **L2 · Munchkinland — Silver Shoes Claim & Companion Unlocks**:
+   - **Silver Shoes Claim**: Sweeping 360° sparkle orbit around Dorothy's feet as the Silver Shoes lock on with chime bursts.
+   - **Freeing the Scarecrow**: 360° orbit as Dorothy unties him from the cornfield pole, he tumbles comedically onto the straw, bounces upright, and tips his hat.
+   - **Oiling the Tin Man**: 360° close orbit as the oil-can mists his rusted joints, gears click back to life, and he flourishes his gleaming axe.
+   - **Calming the Cowardly Lion**: Heroic low-angle orbit as the Lion shakes off his timidity and lets out a golden mane-flaring roar.
+3. **L3a · Kalidah Wilds — Chasm 2 Towering Pine Fell**: Sweeping canyon-wide 360° camera watching the Tin Man's final axe cleave, the giant pine creaking and crashing across the turquoise rapids with a towering water-spray plume.
+4. **L3b · Deadly Poppy Field — Field Mouse Rescue Cart**: Joyful low-to-ground 360° tracking shot as the Field Mice hitch their silk harness and pull the Lion's timber cart out of the scarlet poppies into clear air.
+5. **L4 · Winkie Country — Melting the Wicked Witch of the West**: Dramatic high-contrast 360° orbit around the Witch as Dorothy splashes the water bucket, green steam erupts, and the Witch dissolves down to her pointed hat & Golden Cap while the Winged Monkeys kneel.
+6. **L5 · Emerald City — Toto Pulls the Curtain & The Great Balloon Escape**:
+   - **Curtain Reveal**: Tight playful 360° swoop following Toto dashing behind the green velvet curtain and yanking it open to expose the Humbug Wizard frantically pulling levers.
+   - **Balloon Ascent**: Sweeping upward 360° skyward orbit as the silk hot-air balloon snaps its moorings and drifts into the emerald clouds while Dorothy & Toto sprint beneath it.
+7. **L6a · Dainty China Country — Porcelain Stile Vault & Giant Spider Fall**: Graceful 360° arc as the party vaults over the glazed china wall (Scarecrow/Lion balancing carefully!) and a victorious low-angle orbit when the Lion slays the Giant Forest Spider and the forest beasts crown him King.
+8. **L6b · Quadling Country — Glinda's Silver Heel-Click Ceremony**: Iconic 360° ascending swirl around Dorothy as she hugs Scarecrow, Tin Man, and Lion goodbye, clicks her Silver Heels three times (`"There's no place like home"`), and lifts off in a dazzling silver spiral.
+9. **L7 · Kansas Homecoming — Aunt Em & Uncle Henry Reunion**: Warm, slow 360° sepia-to-silver homecoming embrace on the prairie yard with Toto bounding around their heels.
+
+---
+
+## 4. Optional OpenXR VR Support Roadmap (Meta Quest 3 / Apple Vision Pro)
 
 Godot 4.8 ships with native **`OpenXR` (`XRServer`, `XROrigin3D`, `XRCamera3D`, `XRController3D`)**:
 - **Phase VR-1 (Diorama Third-Person VR — Zero Motion Sickness!)**: Like *Moss* & *Astro Bot*, render Oz as a **living tabletop/life-size 3D diorama** where the player looks around with full 6-DoF head tracking while controlling Dorothy & the party with DualSense / Quest Touch / Vision Pro hand-pinch + gamepad!
@@ -56,7 +78,7 @@ Godot 4.8 ships with native **`OpenXR` (`XRServer`, `XROrigin3D`, `XRCamera3D`, 
 
 ---
 
-## 4. Phase Execution Order (`P1.5 → P12.5`)
+## 5. Phase Execution Order (`P1.5 → P12.5`)
 
 - **P1.5**: Custom 2026 PBR Shaders (Velvet Fresnel, Skin SSS, Brushed Tin, Triplanar YBR Cobblestone, Wet Speculars).
 - **P2.5**: Godot 4.8 Forward+ Lighting Overhaul (Volumetric Fog, SSAO, SSIL, ACES Tonemap, Regional LUTs).
