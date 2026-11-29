@@ -27,6 +27,17 @@ Living log for Godot `oz/` vs this vault. Agents append dated bullets; do not de
 | **`P1.5 → P12.5`** | **NEXT CARBON CYCLE:** True 2026 visual/shader/lighting leap (SSS skin, velvet/tin PBR, volumetric fog, SSAO/SSIL), 15-min-per-act world density, optional OpenXR VR | **READY TO START** | [[Gemini 4 Carbon - P1.5 to P12.5 Master Plan]] |
 | `P1.6 → P12.6` | Post-P12.5 retail polish, voice acting / ElevenLabs pack, final certification & Steam/console packaging | **PLANNED** | *To be drafted after P12.5* |
 
+## 2026-11-28 — Post-P12.4 Playtest Polish Pass 6: Full-Party Dialogue Stillness, Natural Pouring Hourglass Sand, Smooth Spike-Free Hot-Air Balloon & Zero-Crash Whimsy `E` Collection
+
+- **Full-Party Dialogue Stillness (`player_controller.gd`, `kansas_controller.gd`, `scarecrow.gd`, `tinman.gd`, `lion.gd`, `toto_companion.gd`):**
+  - Froze horizontal velocity & locomotion for **all** playable characters (Lead and followers alike) whenever `Party.is_dialogue_active()` is true so characters stand naturally still and attentive during conversations with zero re-approaching or residual walk strides.
+- **Natural Pouring Hourglass Sand (`systems/level_transition.gd`):**
+  - Preserved the 2026 emerald-gold-violet color scheme and celestial astrolabe ring while upgrading the hourglass animation to an authentic `1.55s` upright sand pour (top bulb drains smoothly with funnel dimple → thin sparkling golden stream through the narrow glass waist → rising conical mound in the bottom bulb) followed by a smooth eased `0.65s` 180° turn.
+- **Smooth Spike-Free Victorian Hot-Air Balloon (`systems/world_kit.gd`):**
+  - Removed the 16 protruding vertical cigar-ribs that looked like spikes around the crown in `build_hot_air_balloon()`, replacing them with a smooth, classic teardrop silk envelope, flush lower-throat piping seams, and delicate equator tassels.
+- **Zero-Crash Whimsy `E` Collection Across All Levels (`systems/whimsy.gd`, `systems/dialogue_ui.gd`):**
+  - Eliminated the Godot debugger break when collecting Whimsies with `E` on Homecoming, Poppy Field, and other levels by replacing non-uniform `Area3D` scaling (`Vector3(1.45, 0.65, 1.45)` on a `SphereShape3D`) with deferred collision/monitoring disable + uniform scaling, guarding `is_instance_valid(_hud / _label / area)`, and adding a `2.4m` nearest-whimsy fallback in `try_collect()`.
+
 ## 2026-11-28 — Post-P12.4 Playtest Polish Pass 5: Glinda/All-Level Dialogue Progression, Synchronized Party Walk/Run Gaits, Multi-Console Alignment, Natural Dorothy Dialogue Arms & 9-Level Chronological Narrative Sync
 
 - **Glinda's Court & All-Level Dialogue `E` Progression (`systems/party_manager.gd`, `glinda_court.gd`, `china_country.gd`, `kalidah_wilds.gd`, `homecoming.gd`):**
