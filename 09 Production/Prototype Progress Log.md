@@ -27,6 +27,16 @@ Living log for Godot `oz/` vs this vault. Agents append dated bullets; do not de
 | **`P1.5 → P12.5`** | **NEXT CARBON CYCLE:** True 2026 visual/shader/lighting leap (SSS skin, velvet/tin PBR, volumetric fog, SSAO/SSIL), 15-min-per-act world density, optional OpenXR VR | **READY TO START** | [[Gemini 4 Carbon - P1.5 to P12.5 Master Plan]] |
 | `P1.6 → P12.6` | Post-P12.5 retail polish, voice acting / ElevenLabs pack, final certification & Steam/console packaging | **PLANNED** | *To be drafted after P12.5* |
 
+## 2026-11-29 — Post-P12.4 Playtest Polish Pass 11: Solid Fallen Adversaries, 16:9 Safe-Area Letterbox Layer Fix & Zero-Cutoff Narration Queue
+
+- **Solid Fallen Adversaries Across All Levels (`china_country.gd`, `kalidah_wilds.gd`, `puppet_munchkin.gd`, `winged_monkey.gd`):**
+  - Switched slain adversaries (Giant Forest Spider, Kalidah Beasts, Rogue Munchkins/Marshals, Winged Monkeys) from `collision_layer = 0` → `collision_layer = 1` (World Solid, combat Layer 4 removed) and kept Kalidahs & Winged Monkeys visibly downed on the ground so players and companions walk around every slain foe just like fallen Fighting Trees.
+- **16:9 Safe-Area & Cinema Letterbox Layer Fix (`systems/dialogue_ui.gd`, `project.godot`):**
+  - Moved the cinema letterbox bars onto their own lower `CanvasLayer` (`layer = 6`, strictly behind `PlayHUD` at `10` and `DialogueUI` at `18`), trimmed bar height to `28px`, increased Dialogue card bottom safe-area padding (`-32px`), and locked `window/stretch/aspect="keep"` in `project.godot` so neither the top-left Objective card nor the bottom Dialogue card ever clips on 16:9 widescreen displays.
+- **Zero-Cutoff Narration Queue & Narration-Aware Loading Screen (`systems/dialogue_ui.gd`, `systems/level_transition.gd`):**
+  - Added a FIFO `_narration_queue` in `DialogueUI` so rapid ambient/pickup narrations (e.g. Shattered Memory + Treasure Chest inside buildings, Whimsy lines, level intros) play sequentially to completion instead of cutting each other off, while player-driven `E` conversations stay instant.
+  - Updated `LevelTransition.go_to()` to hold the hourglass screen briefly (up to `6.5s`) while `DialogueUI.is_narration_busy()` is true so exit narrations (like Glinda's 3× Silver Heel-Click) finish cleanly before the next level loads.
+
 ## 2026-11-28 — Post-P12.4 Playtest Polish Pass 10: Impassable Kalidah River Gorge & Cliff Walls, Restored Wide Oz Throne-Hall Shot & Natural Death-Curled Spider
 
 - **Impassable Kalidah Wilds River Gorge (`regions/wilds/kalidah_wilds.gd`):**
