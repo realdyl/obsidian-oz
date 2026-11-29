@@ -27,6 +27,15 @@ Living log for Godot `oz/` vs this vault. Agents append dated bullets; do not de
 | **`P1.5 → P12.5`** | **NEXT CARBON CYCLE:** True 2026 visual/shader/lighting leap (SSS skin, velvet/tin PBR, volumetric fog, SSAO/SSIL), 15-min-per-act world density, optional OpenXR VR | **READY TO START** | [[Gemini 4 Carbon - P1.5 to P12.5 Master Plan]] |
 | `P1.6 → P12.6` | Post-P12.5 retail polish, voice acting / ElevenLabs pack, final certification & Steam/console packaging | **PLANNED** | *To be drafted after P12.5* |
 
+## 2026-11-29 — Post-P12.4 Playtest Polish Pass 17: Universal Oz Forward Facing, Distant Emerald City Horizons & Toto Failed Vase Mini-Stomp
+
+- **Universal Forward Facing on Spawn (`actors/dorothy/player_controller.gd`, `systems/party_manager.gd`, all Oz regions):**
+  - Fixed root cause of Dorothy & companions facing backward on `kalidah_wilds.tscn` and post-Munchkinland levels: `empower_shoes()` had been starting a `0.45s` absolute `visual.rotation:y` tween (`0.0 → TAU`) that overwrote `Party.face_all_forward(PI)` after spawn. Added `empower_shoes(silent: bool = false)` with `.as_relative()` rotation tweening, cancelled any lingering `_empower_tween` inside `Party.face_all_forward()` (which also aligns Toto), and wired forward facing across all Oz levels.
+- **Distant Emerald City Horizon Spires (`kalidah_wilds.gd`, `west_castle.gd`, `china_country.gd`, `glinda_court.gd`):**
+  - Placed `WorldKit.add_emerald_skyline(...)` straight ahead at the end of the Yellow Brick Road on every Oz level so the glowing Emerald City spires are visible on the horizon immediately upon spawning (matching Munchkinland & Poppy Road).
+- **Toto Failed Mini-Stomp Attempt on Vases (`actors/companions/toto_companion.gd`):**
+  - When Toto stands on top of a destructible vase and presses `F`, he hops up (`velocity.y = 5.4`), lands back down onto the vase with a harmless `*tink!* Too small!` ring/label and playful head-tilt flourish, failing to shatter it because he's too small (ground-level direct barks still shatter vases).
+
 ## 2026-11-29 — Post-P12.4 Playtest Polish Pass 16: Natural Party Personal-Space Separation & Unified Gameplay/Dialogue Frame Margins
 
 - **Natural Party Formation & Zero-Clipping Personal Space (`systems/locomotion_util.gd`, `player_controller.gd`, `scarecrow.gd`, `tinman.gd`, `lion.gd`, `toto_companion.gd`, `party_manager.gd`):**
