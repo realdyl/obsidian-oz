@@ -27,6 +27,13 @@ Living log for Godot `oz/` vs this vault. Agents append dated bullets; do not de
 | **`P1.5 → P12.5`** | **NEXT CARBON CYCLE:** True 2026 visual/shader/lighting leap (SSS skin, velvet/tin PBR, volumetric fog, SSAO/SSIL), 15-min-per-act world density, optional OpenXR VR | **READY TO START** | [[Gemini 4 Carbon - P1.5 to P12.5 Master Plan]] |
 | `P1.6 → P12.6` | Post-P12.5 retail polish, voice acting / ElevenLabs pack, final certification & Steam/console packaging | **PLANNED** | *To be drafted after P12.5* |
 
+## 2026-11-29 — Post-P12.4 Playtest Polish Pass 18: Kalidah Wilds Rocky Abyss (Chasm 1) & Spyro-Style 360° Dynamic Party Sprint-Leap Cutscene
+
+- **Distinct Impassable Chasm 1 ("The Jagged Rocky Abyss") vs. Chasm 2 ("The Raging Turquoise River Gorge") (`regions/wilds/kalidah_wilds.gd`):**
+  - Redesigned Chasm 1 into a dramatic dry rocky abyss with violet mist layers, 18 jagged obsidian-granite stone fangs/spires jutting up from the chasm floor, glowing amber brink beacons, and a full-width impassable cliff barrier (`Chasm1ImpassableBarrier`, removing the walk-around root arch) so Chasm 1 is visually distinct from Chasm 2's turquoise river gorge and cannot be walked across on foot.
+- **Spyro: Year of the Dragon-Style Dynamic 360° Party Sprint-Leap Action Vignette (`regions/wilds/kalidah_wilds.gd`):**
+  - Pressing `E` at Chasm 1's brink (reliably active in both directions) now triggers a sweeping 360° dynamic orbiting action camera (`ChasmLeapActionCam`) with cinema letterbox bars as all 5 playable characters (**Dorothy, Lion, Scarecrow, Tin Man, and Toto**) sprint-charge the cliff rim and launch in a staggered athletic parabolic leap across the abyss with afterimage trails and landing shockwave puffs.
+
 ## 2026-11-29 — Post-P12.4 Playtest Polish Pass 17: Universal Oz Forward Facing, Distant Emerald City Horizons & Toto Failed Vase Mini-Stomp
 
 - **Universal Forward Facing on Spawn (`actors/dorothy/player_controller.gd`, `systems/party_manager.gd`, all Oz regions):**
