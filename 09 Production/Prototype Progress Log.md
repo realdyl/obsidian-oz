@@ -27,6 +27,20 @@ Living log for Godot `oz/` vs this vault. Agents append dated bullets; do not de
 | **`P1.5 → P12.5`** | **NEXT CARBON CYCLE:** True 2026 visual/shader/lighting leap (SSS skin, velvet/tin PBR, volumetric fog, SSAO/SSIL), 15-min-per-act world density, optional OpenXR VR | **READY TO START** | [[Gemini 4 Carbon - P1.5 to P12.5 Master Plan]] |
 | `P1.6 → P12.6` | Post-P12.5 retail polish, voice acting / ElevenLabs pack, final certification & Steam/console packaging | **PLANNED** | *To be drafted after P12.5* |
 
+## 2026-11-29 — Post-P12.4 Playtest Polish Pass 24: Winkie Castle `apply_fear` & `lion.gd` Fix, Custom Granite PBR Texture, Clear-Depth Gloomy Pit, 3-Chop Auto-Crossing & Poppy Lion Forward Run
+
+- **Fixed Winkie Castle Runtime Error & Global Code-Mode Lock (`actors/enemies/winged_monkey.gd`, `actors/companions/lion.gd`, `systems/combat_fx.gd`):**
+  - Updated `winged_monkey.gd`'s `apply_fear(dur, _from_pos = Vector3.ZERO)` to accept the 2nd origin argument passed by Lion's Roar (`lion.gd:272`) and Toto's Curtain-Pull Dash, removing the runtime error that jumped Godot into code mode (and cleaned up the two stray `c` characters accidentally typed into `lion.gd:272-273` while whipping!). Also guarded `CombatFx.whip_lash()`'s `look_at()` against vertical collinearity when whipping overhead Winged Monkeys.
+- **Custom Nano Banana Natural-Grey Granite PBR Texture & Prompt Library (`assets/textures/kalidah_granite.jpg`, `systems/world_kit.gd`, Obsidian):**
+  - Generated a dedicated flat-lit natural grey mountain granite PBR albedo texture (`kalidah_granite.jpg`) replacing the Glinda marble pattern on Chasm 1's 450+ jagged rocks, and authored [[PBR Texture & Environment Prompt Library]] with 8 seamless texture prompts for `P1.5 → P12.5`.
+- **Crystal-Clear Abyssal Chasm 2 Gloomy Pit (`systems/world_kit.gd`):**
+  - Removed the upper translucent fog sheets that made Chasm 2 look like a flat grey path; kept the upper 9m open air over a pitch-black 22m unshaded void with vertical striated cliff ribs, snapped timber guard rails, dangling roots, and deep-only mist (`y = -9.5, -14.5`).
+- **Safe Forward-Facing Chasm 1 & 2 Counsel Staging + 3-Chop Auto-Crossing (`systems/party_manager.gd`, `regions/wilds/kalidah_wilds.gd`):**
+  - Added `Party.set_dialogue_stage_override()` so Chasm 1 counsel stages the party safely `6m` back from the jagged rocks (`z = -37.2`) and Chasm 2 counsel stages everyone cleanly in front of the Towering Pine (`z = 28.8`) facing forward toward the tree & Emerald City.
+  - Required **3 Tin Man chops** (`1/3 → 2/3 → 3/3` with axe swing, sparks, and progressive trunk lean) to fell the Towering Pine, immediately transitioning into the 360° single-file pine-log crossing vignette once the tree lands.
+- **Poppy Field Lion Forward Run (`regions/poppy/poppy_road.gd`):**
+  - Oriented the waking Lion to step forward off the front of the cart and face directly toward the exit checkpoint / Emerald City while running forward instead of sidestepping.
+
 ## 2026-11-29 — Post-P12.4 Playtest Polish Pass 23: Multiplied Grey Jagged-Rock Gorge, Deep Gloomy Pit (Chasm 2), Articulated Adversary Limb Locomotion & Guaranteed First-Pass Poppy Sleep
 
 - **Multiplied Natural-Grey Jagged-Rock Gorge (`systems/world_kit.gd`, `regions/wilds/kalidah_wilds.gd`):**
