@@ -27,6 +27,11 @@ Living log for Godot `oz/` vs this vault. Agents append dated bullets; do not de
 | **`P1.5 → P12.5`** | **NEXT CARBON CYCLE:** True 2026 visual/shader/lighting leap (SSS skin, velvet/tin PBR, volumetric fog, SSAO/SSIL), 15-min-per-act world density, optional OpenXR VR | **READY TO START** | [[Gemini 4 Carbon - P1.5 to P12.5 Master Plan]] |
 | `P1.6 → P12.6` | Post-P12.5 retail polish, voice acting / ElevenLabs pack, final certification & Steam/console packaging | **PLANNED** | *To be drafted after P12.5* |
 
+## 2026-11-29 — Post-P12.4 Playtest Polish Pass 14: Toto Sonic Bark Shatters Vases Across All Levels
+
+- **Toto Sonic Bark Shatters Vases (`actors/companions/toto_companion.gd`):**
+  - Added `"destructibles"` group handling to `_do_bark()` so Toto's sonic bark (`F`) shatters vases directly in front of him (`<= bark_radius`, `3.6m` / `5.0m` with Silver Collar) across every level in the game.
+
 ## 2026-11-29 — Post-P12.4 Playtest Polish Pass 13: Toto Sonic-Bark-Only Vase Smash & Fix Per-Frame `_sync_dialogue_quiet_hours` Party Gauge Gate
 
 - **Toto Sonic-Bark-Only Vase Smash (`actors/companions/toto_companion.gd`):**
