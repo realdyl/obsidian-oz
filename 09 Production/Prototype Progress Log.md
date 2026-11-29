@@ -27,6 +27,13 @@ Living log for Godot `oz/` vs this vault. Agents append dated bullets; do not de
 | **`P1.5 → P12.5`** | **NEXT CARBON CYCLE:** True 2026 visual/shader/lighting leap (SSS skin, velvet/tin PBR, volumetric fog, SSAO/SSIL), 15-min-per-act world density, optional OpenXR VR | **READY TO START** | [[Gemini 4 Carbon - P1.5 to P12.5 Master Plan]] |
 | `P1.6 → P12.6` | Post-P12.5 retail polish, voice acting / ElevenLabs pack, final certification & Steam/console packaging | **PLANNED** | *To be drafted after P12.5* |
 
+## 2026-11-29 — Post-P12.4 Playtest Polish Pass 13: Toto Sonic-Bark-Only Vase Smash & Fix Per-Frame `_sync_dialogue_quiet_hours` Party Gauge Gate
+
+- **Toto Sonic-Bark-Only Vase Smash (`actors/companions/toto_companion.gd`):**
+  - Removed `try_stomp_vase_under()` from Toto's `_do_bark()` so tiny Toto only shatters vases via the sonic power of his Bark (`F`), while Dorothy, Scarecrow, Tin Man, and Lion retain Jump-Stomp vase smashing.
+- **Party Medallion Wheel & Armament Dock Live on ALL Oz Levels (`ui/play_hud.gd`):**
+  - Removed the remaining `and (_roster_text != "")` check in `_sync_dialogue_quiet_hours()` (line 593) that was re-hiding `_party_wheel` and `_armament_dock` every frame on Poppy Field, Kalidah Wilds, Winkie Castle, Emerald City, Dainty China Country, and Glinda's Court.
+
 ## 2026-11-29 — Post-P12.4 Playtest Polish Pass 12: Top-Left Objective Card Safe-Area Fix & Universal Party Medallion Wheel Across All Oz Levels
 
 - **Top-Left Objective Card 16:9 Safe-Area Fix (`ui/play_hud.tscn`, `ui/play_hud.gd`):**
