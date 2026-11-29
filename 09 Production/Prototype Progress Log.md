@@ -6,7 +6,7 @@ tags:
   - oz
   - oz/production
   - oz/prototype
-updated: 2026-11-28
+updated: 2026-11-29
 ---
 
 # Prototype Progress Log
@@ -14,9 +14,9 @@ updated: 2026-11-28
 Living log for Godot `oz/` vs this vault. Agents append dated bullets; do not delete history.
 
 > [!IMPORTANT] **CURRENT PHASE STATUS (Single Source of Truth)**
-> - **Last Completed Major Carbon Cycle:** **`P1.4 → P12.4`** (Completed 2026-11-26, plus Post-P12.4 Playtest Polish Passes 1–4 through 2026-11-28)
-> - **Current Working Phase:** **Post-`P12.4` Polish & Readiness**
-> - **Next Major Gemini 4 Carbon Cycle:** **`P1.5 → P12.5`** — Blueprint ready in [[Gemini 4 Carbon - P1.5 to P12.5 Master Plan]] (True 2026 PBR/Shader/Volumetric Lighting Leap, 15-min-per-act depth, OpenXR VR roadmap)
+> - **Last Completed Major Carbon Cycle:** **`P1.4 → P12.4`** (Completed 2026-11-26, plus Post-P12.4 Playtest Polish Passes 1–28 through 2026-11-29)
+> - **Current Working Phase:** **Post-`P12.4` Polish Complete — Ready for `P1.5 → P12.5`**
+> - **Next Major Gemini 4 Carbon Cycle:** **`P1.5 → P12.5`** — Enriched Blueprint ready in [[Gemini 4 Carbon - P1.5 to P12.5 Master Plan]] (True 2026 PBR/Shader/Volumetric Lighting Leap, Foot-IK & Cloth Dexterity, Unified 9-Act 360° Vignettes, 15-min-per-act depth, OpenXR VR roadmap)
 > - **Upcoming Cycle After That:** **`P1.6 → P12.6`**
 
 | Cycle | Scope | Status | Master Plan / Doc |
