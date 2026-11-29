@@ -27,6 +27,17 @@ Living log for Godot `oz/` vs this vault. Agents append dated bullets; do not de
 | **`P1.5 → P12.5`** | **NEXT CARBON CYCLE:** True 2026 visual/shader/lighting leap (SSS skin, velvet/tin PBR, volumetric fog, SSAO/SSIL), 15-min-per-act world density, optional OpenXR VR | **READY TO START** | [[Gemini 4 Carbon - P1.5 to P12.5 Master Plan]] |
 | `P1.6 → P12.6` | Post-P12.5 retail polish, voice acting / ElevenLabs pack, final certification & Steam/console packaging | **PLANNED** | *To be drafted after P12.5* |
 
+## 2026-11-29 — Post-P12.4 Playtest Polish Pass 23: Multiplied Grey Jagged-Rock Gorge, Deep Gloomy Pit (Chasm 2), Articulated Adversary Limb Locomotion & Guaranteed First-Pass Poppy Sleep
+
+- **Multiplied Natural-Grey Jagged-Rock Gorge (`systems/world_kit.gd`, `regions/wilds/kalidah_wilds.gd`):**
+  - Replaced dark charcoal basalt with bright veined natural-grey PBR stone (`quadling_marble.jpg` tinted across pale limestone grey, weathered ash granite, and cool slate grey) and multiplied rock density ~4× via 3 `MultiMeshInstance3D` batches (`220` sharp grey stone spires + `160` angular fractured grey blades/boulders + `70` pale quartz shards + emerald moss & crumbling Yellow Brick Road slabs).
+- **Chasm 2 Deep Gloomy Bottomless Pit (`systems/world_kit.gd`, `regions/wilds/kalidah_wilds.gd`):**
+  - Built `WorldKit.build_kalidah_gloomy_pit()` replacing the bright river with a plunging 18m stepped abyssal pit, 4 layered eerie fog/gloom curtains, 24 gnarled petrified roots dangling over both rims, eerie lantern posts, and dim indigo/moss uplighting beneath the fallen pine log.
+- **Zero-Scooting Articulated Adversary Limb Locomotion (`kalidah_wilds.gd`, `oz_encounters.gd`, `china_country.gd`, Obsidian Spec):**
+  - Authored [[Adversary Limb Locomotion & Dexterity Spec]] and upgraded Kalidah Beasts (Wilds), Kalidah Shadow-Chimera (Poppy Field — also stays visibly fallen & solid on death), and Giant Forest Spider (China Country) with full two-jointed hip+knee articulated walking/galloping & alternating tetrapod 8-legged arachnid crawling rigs.
+- **Guaranteed 100% First-Pass Poppy Field Sleep (`regions/poppy/poppy_road.gd`):**
+  - Coupled `dorothy_sleep` and `lion_sleep` to both time AND field penetration depth (`z >= -2.0` hard trigger, clamping drop coordinates cleanly inside the scarlet poppies) so sprinting, jumping, or Silver-Blinking can never bypass the first-pass slumber.
+
 ## 2026-11-29 — Post-P12.4 Playtest Polish Pass 22: Glinda-Pool Grade PBR Jagged-Rock Gorge (Kalidah Chasm 1) & Natural "Roar" TTS Pronunciation
 
 - **PBR Jagged-Rock Gorge Architecture (`systems/world_kit.gd`, `regions/wilds/kalidah_wilds.gd`, Obsidian Spec):**

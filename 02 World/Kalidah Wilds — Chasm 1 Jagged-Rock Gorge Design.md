@@ -1,5 +1,5 @@
 ---
-title: Kalidah Wilds — Chasm 1 Jagged-Rock Gorge Design
+title: Kalidah Wilds — Chasm 1 Jagged-Rock Gorge & Chasm 2 Gloomy Pit Design
 type: world
 status: active
 tags:
@@ -9,28 +9,27 @@ tags:
 updated: 2026-11-29
 ---
 
-# Kalidah Wilds — Chasm 1 Jagged-Rock Gorge Design (Baum Ch. 7)
+# Kalidah Wilds — Two Great Chasms Visual Design Sprint (Baum Ch. 7)
 
-## 1. Literary & Narrative Grounding
-In L. Frank Baum's *The Wonderful Wizard of Oz* (Chapter 7, *"The Journey to the Great Oz"*):
-> *"They had not gone far before they came to a great ditch that crossed the road and divided the forest as far as they could see on either side. It was a very wide ditch, and when they crept up to the edge and looked into it they could see it was also very deep, and there were many big, jagged rocks at the bottom."*
+## 1. Chasm 1 (`z = -25.0`): Multiplied Natural-Grey Jagged-Rock Gorge
+- **Why rocks looked black previously**: `winkie_basalt.jpg` has an almost-black base albedo; multiplying it by medium tints rendered near-black silhouettes.
+- **Grey Stone Palette (harmonized with Kalidah dusk & Yellow Brick Road)**:
+  - **Sunlit Pale Limestone Grey**: `quadling_marble.jpg` tinted `Color(0.76, 0.77, 0.80)`, roughness `0.78` — crisp bright grey highlights on upper jagged peaks.
+  - **Weathered Ash Granite Grey**: `quadling_marble.jpg` tinted `Color(0.58, 0.60, 0.64)`, roughness `0.84` — primary rock mass.
+  - **Cool Slate Grey**: `quadling_marble.jpg` tinted `Color(0.42, 0.44, 0.49)`, roughness `0.88` — deeper crevices & stepped cliff walls.
+  - **Pale Quartz-Silver Veins**: `Color(0.86, 0.88, 0.92)`, subtle `0.22` emission — mineral glint along jagged edges.
+  - **Emerald Forest Moss**: `Color(0.20, 0.44, 0.24)` — organic tufts wedged into rock cracks.
+- **Poppy-Field-Scale Multiplied Density (`MultiMeshInstance3D` — 450+ sculpted rocks in 3 batched draw calls!)**:
+  - **220 Sharp Jagged Grey Crag Spires** (`5-sided CylinderMesh` needles, varied tilt & height) packed densely across the entire `110m × 12m` ditch — extra dense right inside the Yellow Brick Road gap (`x = -8..+8`, rising visibly up to `y = +0.25m..+1.10m`) and towering cathedral-grey jaws (`+1.5m..+3.4m`) on the flanks.
+  - **160 Angular Fractured Grey Boulders & Slabs** (`PrismMesh` / tilted `BoxMesh` shards) wedged tightly around the spire bases so there are zero bare flat floor gaps.
+  - **70 Pale Quartz & Moss Accent Shards** plus **crumbling Yellow Brick Road slabs** tilting off both rims + dual warm-moonlit & cool-silver canyon rim `OmniLight3D` pools.
 
-Chasm 1 must visually contrast completely with Chasm 2 (the **Raging Turquoise River Gorge** bridged by the Towering Ancient Pine):
-- **Chasm 1**: Dry, treacherous **Jagged-Rock Ditch** — sharp towering rock blades, fractured boulders, crumbling yellow-brick brink slabs, emerald forest moss, and warm/cool rim lighting so the hazard is unmistakable *from the road approach*.
-- **Chasm 2**: Wet **Raging Turquoise River Gorge** — foaming rapids, sheer river cliffs, and the towering pine felled by the Tin Man.
+---
 
-## 2. Camera Sightline & Silhouette Math
-When the player approaches Chasm 1 (`z = -31.0 .. -19.0`, center `cz = -25.0`) on the Yellow Brick Road (`y = 0.08`), the 3rd-person camera sits near `(0, 2.6, -35.5)`. Any geometry hidden below `y = -1.8` is occluded by the north cliff lip!
-Therefore:
-- **Center Road Gap (`x = -5.5 .. +5.5`)**: Jagged rock spires and fractured boulder clusters rise from the chasm floor (`y = -4.6`) up to **`y = +0.20m .. +1.05m`** — visibly breaking above the cliff horizon right in front of Dorothy while leaving a clear dramatic arc above (`y = +1.4m .. +5.4m`) for the Cowardly Lion's leap!
-- **Flanking Gorge Walls (`|x| = 5.5 .. 42.0`)**: Massive cathedral-like jagged rock fangs and layered stone buttresses soar up to **`y = +1.4m .. +3.2m`**, framing the Yellow Brick Road gap like stone jaws.
-
-## 3. PBR Material & Lighting Craftsmanship (Matching Glinda's Court Reflecting Pools)
-Using real PBR textures (`winkie_basalt.jpg` & `yellow_brick.jpg`) via `WorldKit.make_pbr_mat()`:
-1. **Sunlit Pale Granite** (`winkie_basalt.jpg`, tint `Color(0.76, 0.72, 0.68)`, roughness `0.78`) — catches dusk sky light on sharp upper rock ridges so every peak pops cleanly!
-2. **Weathered Canyon Slate** (`winkie_basalt.jpg`, tint `Color(0.50, 0.47, 0.52)`, roughness `0.84`) — rugged mid-crag stone bodies and stepped cliff strata.
-3. **Deep Basalt Shadow** (`winkie_basalt.jpg`, tint `Color(0.24, 0.22, 0.28)`, roughness `0.90`) — lower abyss bedrock and shadowed bases.
-4. **Glinting Amber-Quartz Veins** (`Color(0.95, 0.80, 0.46)`, metallic `0.35`, emission `0.42`) — razor-thin mineral shards & fractured crystal seams catching the canyon rim light.
-5. **Emerald Forest Moss** (`Color(0.18, 0.42, 0.22)`, roughness `0.92`) — organic moss shelves wedged into cliff crevices.
-6. **Crumbling Yellow-Brick Brink Slabs** (`yellow_brick.jpg`, tint `Color(0.95, 0.82, 0.30)`) — broken road chunks tilting downward into the jagged rocks along both `z = -31.0` and `z = -19.0`.
-7. **Canyon Rim Uplighting**: Two warm amber/violet `OmniLight3D` pools nestled inside the ditch (`y = -0.8`, range `18m`) casting dramatic upward rim highlights across the faceted rock teeth so they never turn into dark silhouettes!
+## 2. Chasm 2 (`z = 41.5`): The Deep, Dark, Gloomy Bottomless Pit
+- **Visual Contrast**: Replaces the bright river with a truly **deep, gloomy, eerie abyssal pit** beneath and around the Towering Ancient Pine bridge:
+  - **Plunging 18m Vertical Chasm Shaft**: Multi-tiered dark weathered slate-grey & shadowed cliff walls stepping down to an abyssal void floor at `y = -18.0` (pure pitch void `Color(0.015, 0.012, 0.025)`).
+  - **4 Layered Eerie Drifting Fog / Gloom Sheets**: Translucent indigo-charcoal & faint eerie sickly-emerald mist planes hovering at `y = -1.1, -3.4, -6.5, -10.5` so depth fades convincingly into darkness.
+  - **Gnarled Petrified Dead Roots & Dangling Cliff Vines**: 24 twisted dead roots curling over both rims and hanging down into the dark pit.
+  - **Crumbling Rim Stone & Weathered Warning Posts**: Fractured road bricks + dim eerie lantern posts framing the pine bridge landing points.
+  - **Subtle Eerie Abyssal Uplight**: Low-intensity cold indigo (`Color(0.26, 0.30, 0.56)`) & ghostly pale-moss (`Color(0.22, 0.42, 0.36)`) lights buried deep down at `y = -5.5` so the pit walls read with moody, terrifying depth rather than flat black.
