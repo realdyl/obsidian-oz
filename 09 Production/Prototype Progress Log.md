@@ -27,6 +27,21 @@ Living log for Godot `oz/` vs this vault. Agents append dated bullets; do not de
 | **`P1.5 → P12.5`** | **NEXT CARBON CYCLE:** True 2026 visual/shader/lighting leap (SSS skin, velvet/tin PBR, volumetric fog, SSAO/SSIL), 15-min-per-act world density, optional OpenXR VR | **READY TO START** | [[Gemini 4 Carbon - P1.5 to P12.5 Master Plan]] |
 | `P1.6 → P12.6` | Post-P12.5 retail polish, voice acting / ElevenLabs pack, final certification & Steam/console packaging | **PLANNED** | *To be drafted after P12.5* |
 
+## 2026-11-28 — Post-P12.4 Playtest Polish Pass 9: Jump-Stomp Vase Smash, Wizard Projection Wide Camera & Party Facing, 2026 Sculpted Wizard, Sideways Dead Spider, Unified Rustic Chicken Coop & Elaborate Kansas Shutter/Cellar
+
+- **Jump-Stomp Vase Smash (`systems/locomotion_util.gd`, `player_controller.gd`, `scarecrow.gd`, `tinman.gd`, `lion.gd`, `toto_companion.gd`):**
+  - Added `Locomotion.try_stomp_vase_under(actor)` so pressing `F` while standing on top of any destructible vase launches the character upward (`velocity.y = 6.4`) and slams down in a golden `"✦ STOMP SMASH!"` shockwave that shatters the vase beneath their feet across all 5 playable characters.
+- **Wizard Projection Camera & Full-Party Facing (`systems/party_manager.gd`):**
+  - Fixed `WizardProjection` front direction (`+Z` down the Great Hall) so all active party members stage cleanly in front of Oz (`arc_radius = 9.4m`) and immediately face the Projection from line 1, and pulled the Projection camera back to a grand theatrical wide shot (`11.4m`) framing the full holographic head & astrolabe halo while keeping tight close-ups for party speakers.
+- **2026 Flagship Humbug Wizard Model (`systems/world_kit.gd`):**
+  - Upgraded `build_humbug_wizard()` with emerald-velvet Victorian frock coat & flared coattails, satin lapels, gold-brocade double-breasted waistcoat with pocket-watch chain & fob, emerald silk cravat with ruby stickpin, silver showman hair fringe & handlebar mustache, gold pince-nez spectacles, spatted dress boots, silk opera top hat & Omaha ticket.
+- **Natural Sideways Dead Giant Forest Spider (`regions/south/china_country.gd`):**
+  - Adjusted the slain spider's final pose (`rotation_degrees.z = 76°`, `position.y = 0.88`) so it rests visibly sideways on top of the forest floor instead of clipping underground.
+- **Unified Rustic Chicken Coop Interior (`regions/kansas/homecoming.gd`):**
+  - Switched Homecoming's Chicken Coop interior to `WorldKit.build_kansas_interior(_coop_fitout, "Chicken coop")` so both Kansas levels share the exact same wider, rustic wood-plank interior.
+- **Elaborate Kansas L1 Shutter & Cellar Choreography (`regions/kansas/farmyard.gd`):**
+  - Animated Dorothy turning & reaching out to swing the heavy farmhouse shutter shut with a latch burst, and physically swinging both slanted storm-cellar bulkhead doors open (`68°`) with glowing subterranean lantern light before the cyclone arrives.
+
 ## 2026-11-28 — Post-P12.4 Playtest Polish Pass 8: Clickable Dialogue Continue, Lion Dialogue Camera, Dead Spider Pose, Chicken Coop TTS, Kansas Aunt Em Facing & 4-Rogue Opening Squad
 
 - **Clickable `"E continue ▸"` Button + Cursor During Dialogue (`systems/dialogue_ui.gd`, `systems/party_manager.gd`):**
