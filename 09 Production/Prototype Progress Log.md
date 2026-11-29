@@ -27,6 +27,17 @@ Living log for Godot `oz/` vs this vault. Agents append dated bullets; do not de
 | **`P1.5 → P12.5`** | **NEXT CARBON CYCLE:** True 2026 visual/shader/lighting leap (SSS skin, velvet/tin PBR, volumetric fog, SSAO/SSIL), 15-min-per-act world density, optional OpenXR VR | **READY TO START** | [[Gemini 4 Carbon - P1.5 to P12.5 Master Plan]] |
 | `P1.6 → P12.6` | Post-P12.5 retail polish, voice acting / ElevenLabs pack, final certification & Steam/console packaging | **PLANNED** | *To be drafted after P12.5* |
 
+## 2026-11-29 — Post-P12.4 Playtest Polish Pass 25: 8 Custom PBR Textures Installed, True Pitch-Black Abyssal Pit (Chasm 2), Universal Front-Facing NPC Staging & Seamless Auto-Trigger Dialogue
+
+- **Installed All 8 User-Generated Seamless PBR Textures (`assets/textures/`):**
+  - Saved all 8 custom textures (`kalidah_granite.jpg`, `kalidah_pit_slate.jpg`, `forest_pine_bark.jpg`, `silver_cobble_ybr_worn.jpg`, `poppy_meadow_soil.jpg`, `china_porcelain_glaze.jpg`, `munchkin_cobble_meadow.jpg`, `kansas_prairie_dust.jpg`) into `oz/assets/textures/` and wired `kalidah_granite.jpg`, `kalidah_pit_slate.jpg`, `forest_pine_bark.jpg`, `silver_cobble_ybr_worn.jpg`, and `china_porcelain_glaze.jpg` live in-game.
+- **Unmistakable Deep, Dark, Gloomy Pit on Kalidah Chasm 2 (`systems/world_kit.gd`):**
+  - Eliminated the grazing-angle "flat grey path" illusion and gate-like wooden rails: textured `kalidah_pit_slate.jpg` jagged cliff rims now plunge within `1.4m` into a pure unshaded pitch-black `18m` abyssal void wall & floor, lined with 28 irregular slate outcrops, crumbling worn yellow bricks, 34 vertical hanging petrified roots, and narrow eerie wisps far below.
+- **Universal Face-to-Face Dialogue Staging (`systems/party_manager.gd`):**
+  - Fixed Kansas L1 & L7 side-view Aunt Em framing: `_collect_stageable_party()` now falls back to `"player"` + `"toto"` when `Party._members` is empty (Kansas), and `_face_node_toward()` rotates root NPC nodes directly when they have no `Visual` child so Aunt Em, Glinda, China Princess, and all playable characters automatically assume cleanly-spaced front-facing positions on every level.
+- **Consistent Auto-Trigger Dialogue on Approach Across ALL Levels (`farmyard.gd`, `kalidah_wilds.gd`, `wizard_tower.gd`, `china_country.gd`, `glinda_court.gd`, `homecoming.gd`):**
+  - Matching Munchkinland's Locasta, approaching Aunt Em (Kansas L1 & L7), Chasm 1 & Chasm 2 brinks (Kalidah Wilds), the Emerald Throne (Wizard Tower), the China Princess (China Country), and Glinda (Glinda's Court) now automatically begins dialogue & stages the party seamlessly without requiring an extra `E` press.
+
 ## 2026-11-29 — Post-P12.4 Playtest Polish Pass 24: Winkie Castle `apply_fear` & `lion.gd` Fix, Custom Granite PBR Texture, Clear-Depth Gloomy Pit, 3-Chop Auto-Crossing & Poppy Lion Forward Run
 
 - **Fixed Winkie Castle Runtime Error & Global Code-Mode Lock (`actors/enemies/winged_monkey.gd`, `actors/companions/lion.gd`, `systems/combat_fx.gd`):**
