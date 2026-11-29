@@ -27,6 +27,13 @@ Living log for Godot `oz/` vs this vault. Agents append dated bullets; do not de
 | **`P1.5 → P12.5`** | **NEXT CARBON CYCLE:** True 2026 visual/shader/lighting leap (SSS skin, velvet/tin PBR, volumetric fog, SSAO/SSIL), 15-min-per-act world density, optional OpenXR VR | **READY TO START** | [[Gemini 4 Carbon - P1.5 to P12.5 Master Plan]] |
 | `P1.6 → P12.6` | Post-P12.5 retail polish, voice acting / ElevenLabs pack, final certification & Steam/console packaging | **PLANNED** | *To be drafted after P12.5* |
 
+## 2026-11-29 — Post-P12.4 Playtest Polish Pass 12: Top-Left Objective Card Safe-Area Fix & Universal Party Medallion Wheel Across All Oz Levels
+
+- **Top-Left Objective Card 16:9 Safe-Area Fix (`ui/play_hud.tscn`, `ui/play_hud.gd`):**
+  - Explicitly set `PlayHUD.layer = 10` (above `CinemaLetterboxLayer` at layer `6`) and positioned `ObjectivePanel` at `offset_left = 20.0`, `offset_top = 28.0` so the top-left objective card sits 100% inside the 16:9 frame and is never overlapped by the cinema letterbox bar during dialogue.
+- **Universal Bottom-Left Party Medallion Wheel Across All Oz Levels (`ui/play_hud.gd`):**
+  - Removed the `_roster_text != ""` gate on `_party_wheel` and `_armament_dock` so the identical bottom-left character gauge (with active Lead centered, live `Tab`/`1–5` rotation, and blacked-out locked companions) now appears automatically on **every Oz level** (`Munchkinland`, `Kalidah Wilds`, `Poppy Field`, `Winkie Castle`, `Emerald City`, `Dainty China Country`, `Glinda's Court`) and stays hidden only in Kansas (`kansas_mode == true`).
+
 ## 2026-11-29 — Post-P12.4 Playtest Polish Pass 11: Solid Fallen Adversaries, 16:9 Safe-Area Letterbox Layer Fix & Zero-Cutoff Narration Queue
 
 - **Solid Fallen Adversaries Across All Levels (`china_country.gd`, `kalidah_wilds.gd`, `puppet_munchkin.gd`, `winged_monkey.gd`):**
