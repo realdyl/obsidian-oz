@@ -27,6 +27,19 @@ Living log for Godot `oz/` vs this vault. Agents append dated bullets; do not de
 | **`P1.5 → P12.5`** | **NEXT CARBON CYCLE:** True 2026 visual/shader/lighting leap (SSS skin, velvet/tin PBR, volumetric fog, SSAO/SSIL), 15-min-per-act world density, optional OpenXR VR | **READY TO START** | [[Gemini 4 Carbon - P1.5 to P12.5 Master Plan]] |
 | `P1.6 → P12.6` | Post-P12.5 retail polish, voice acting / ElevenLabs pack, final certification & Steam/console packaging | **PLANNED** | *To be drafted after P12.5* |
 
+## 2026-11-29 — Post-P12.4 Playtest Polish Pass 20: Universal Unobstructed Dialogue Staging, Lion-Lead Mane-Ride Leap & Tin Man Chasm 2 Counsel + 360° Log-Crossing Vignette
+
+- **Universal Zero-Occlusion Dialogue Staging (`systems/party_manager.gd`):**
+  - Expanded party-only counsel staging into a wide 360° open circle (`radius = 3.25m`, evenly dispersed ~`3.8m` apart) facing an empty interior center so the dialogue camera always shoots from clear open space — plus added `_is_sightline_blocked()` camera-corridor occlusion detection across ALL dialogue scenes so Tin Man (or any companion) never stands in front of Scarecrow or any speaking character.
+- **Chasm 1 — Require Lion Lead + Faithful "Hold Fast to the Lion's Mane" 360° Leap Vignette (`regions/wilds/kalidah_wilds.gd`):**
+  - Strictly required `Party.leader_id() == &"lion"` to trigger Chasm 1's leap in either direction (north → south or south → north), with a clear toast prompt if another character presses `E`.
+  - Choreographed the 360° vignette to match Baum's dialogue: Dorothy, Scarecrow, Tin Man, and Toto climb onto & cling tightly to the Cowardly Lion's golden mane/back, and **only the Lion** roars, sprint-charges, and leaps high across the jagged Rocky Abyss before everyone hops cleanly off into formation on the far side.
+- **Chasm 2 — Counsel Dialogue, Tin Man-Only Chop, Permanently Solid Gorge Barrier & 360° Pine-Log Crossing Vignette (`regions/wilds/kalidah_wilds.gd`):**
+  - Added 4-line Chasm 2 Counsel dialogue (`CHASM2_COUNSEL_LINES`) with zero-occlusion 360° dialogue framing before chopping the Towering Pine.
+  - Restricted felling the Towering Pine (`[E]` or `[F]` axe) strictly to **Tin Man Lead** (`&"tinman"`).
+  - Kept `Chasm2ImpassableBarrier` (`11.2m` deep across the river gorge) permanently solid so characters can never walk straight across the empty chasm beside the log.
+  - Added a Spyro-style **360° Timber-Log Crossing Vignette** (`_perform_pine_log_crossing()`): once the pine is felled, **any character** can press `E` at either brink to walk the entire party single-file along the top of the fallen pine trunk across the foaming turquoise river gorge.
+
 ## 2026-11-29 — Post-P12.4 Playtest Polish Pass 19: Fix Kalidah Chasm 1 `E` Debugger Crash & Plan `P1.5 → P12.5` 360° Action Vignettes
 
 - **Fixed Kalidah Chasm 1 `E` Runtime Type Error (`regions/wilds/kalidah_wilds.gd`):**
