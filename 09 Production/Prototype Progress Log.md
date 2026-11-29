@@ -27,6 +27,21 @@ Living log for Godot `oz/` vs this vault. Agents append dated bullets; do not de
 | **`P1.5 → P12.5`** | **NEXT CARBON CYCLE:** True 2026 visual/shader/lighting leap (SSS skin, velvet/tin PBR, volumetric fog, SSAO/SSIL), 15-min-per-act world density, optional OpenXR VR | **READY TO START** | [[Gemini 4 Carbon - P1.5 to P12.5 Master Plan]] |
 | `P1.6 → P12.6` | Post-P12.5 retail polish, voice acting / ElevenLabs pack, final certification & Steam/console packaging | **PLANNED** | *To be drafted after P12.5* |
 
+## 2026-11-28 — Post-P12.4 Playtest Polish Pass 8: Clickable Dialogue Continue, Lion Dialogue Camera, Dead Spider Pose, Chicken Coop TTS, Kansas Aunt Em Facing & 4-Rogue Opening Squad
+
+- **Clickable `"E continue ▸"` Button + Cursor During Dialogue (`systems/dialogue_ui.gd`, `systems/party_manager.gd`):**
+  - Exposed the mouse cursor (`MOUSE_MODE_VISIBLE`) during active dialogue shots and converted `[E] continue ▸` into a hover-highlighted clickable `Button` (`CURSOR_POINTING_HAND`) that triggers `"interact"` on click.
+- **Cowardly Lion Dialogue Camera Framing (`systems/party_manager.gd`):**
+  - Added a quadruped Lion framing profile (`look_y = 0.72`, `cam_y = 1.02`, `desired_dist = 2.15`) so the Cowardly Lion's full face, mane, and body are clearly visible above the dialogue box whenever he speaks.
+- **Giant Forest Spider Passes Out Dead (`regions/south/china_country.gd`):**
+  - Instead of vanishing on death (`visible = false`), the Giant Forest Spider rolls onto its back (`rotation_degrees.z = 174°`, `position.y = 0.52`) and remains visibly passed-out dead on the forest floor.
+- **Chicken Coop TTS Pronunciation (`systems/dialogue_ui.gd`):**
+  - Normalized `"coop"` → `"koop"` in `speak_tts()` only so macOS TTS pronounces *"chicken coop"* naturally instead of *"chicken cooperative"* while keeping on-screen text spelled `"Chicken Coop"`.
+- **Kansas L1 Aunt Em & Uncle Henry Outward Facing (`regions/kansas/farmyard.gd`):**
+  - Set `rotation_degrees.y = 180.0` in `_add_person()` (matching `homecoming.gd`) so Aunt Em and Uncle Henry face outward away from the farmhouse toward Dorothy on both Kansas levels.
+- **Balanced Munchkinland Opening Squad (`regions/munchkinland/landing_square.gd`):**
+  - Capped initial landing rogue Munchkins to **4 total** (instead of 7) so the opening encounter feels snappy and fair.
+
 ## 2026-11-28 — Post-P12.4 Playtest Polish Pass 7: Fix `E`-Key Debugger Crash (`bool(null)`) & Beautified Tin Man `Z`/`C` Oil-Slick Slide
 
 - **Fixed `E`-Key Debugger Break ("Code Mode") Across All Levels (`systems/dialogue_ui.gd`, `player_controller.gd`, `kansas_controller.gd`):**
