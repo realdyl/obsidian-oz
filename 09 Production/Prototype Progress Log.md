@@ -13,19 +13,23 @@ updated: 2026-11-29
 
 Living log for Godot `oz/` vs this vault. Agents append dated bullets; do not delete history.
 
-> [!IMPORTANT] **CURRENT PHASE STATUS (Single Source of Truth)**
-> - **Last Completed Major Carbon Cycle:** **`P1.4 → P12.4`** (Completed 2026-11-26, plus Post-P12.4 Playtest Polish Passes 1–28 through 2026-11-29)
-> - **Current Working Phase:** **Post-`P12.4` Polish Complete — Ready for `P1.5 → P12.5`**
-> - **Next Major Gemini 4 Carbon Cycle:** **`P1.5 → P12.5`** — Enriched Blueprint ready in [[Gemini 4 Carbon - P1.5 to P12.5 Master Plan]] (True 2026 PBR/Shader/Volumetric Lighting Leap, Foot-IK & Cloth Dexterity, Unified 9-Act 360° Vignettes, 15-min-per-act depth, OpenXR VR roadmap)
-> - **Upcoming Cycle After That:** **`P1.6 → P12.6`**
+> [!IMPORTANT] **CURRENT PHASE STATUS (Single Source of Truth — DO NOT SKIP PHASES)**
+> - **Last Completed Major Carbon Cycle:** **`P1.4 → P12.4`** (Completed 2026-11-26, plus Post-`P12.4` Playtest Polish Passes 1–28 through 2026-11-29)
+> - **Current Position:** **Between Cycle 4 (`P12.4` DONE) and Cycle 5 (`P1.5` READY TO START)**
+> - **Next Major Carbon Cycle (Up Now):** **`P1.5 → P12.5`** — *2026–2027 Lighting (`AgX`/SDFGI/Volumetrics), PBR Shaders, Unified 9-Act Vignettes & Gameplay HUD* ([[Gemini 4 Carbon - P1.5 to P12.5 Master Plan]])
+> - **Long-Range Sequential Roadmap (`P1.5 → P12.10`):** Strictly ordered quality runs — see [[Multi-Cycle Carbon Roadmap (P1.5 to P12.10)]]
 
-| Cycle | Scope | Status | Master Plan / Doc |
+| Cycle | Focus / Scope | Status | Master Plan / Doc |
 | --- | --- | --- | --- |
 | `P1.0 → P12.2` | Core L1–L7 playable spine, party swap, combat, 2026 GUI foundation | **DONE** | [[Retail Completeness Audit & Phase P6-P12 Roadmap]] |
 | `P1.3 → P12.3` | Carbon One-Shot: unified 2026 GUI palette, 360° floor-safe camera, boutique & grimoire overhaul | **DONE** | [[Gemini 4 Carbon - P1.3 to P12.3 One-Shot Master Plan]] |
-| `P1.4 → P12.4` | Carbon Master Iteration: viseme lip-sync + ElevenLabs hook, all-party `Z/X/C` kits, `L3a Kalidah Wilds` & `L6a Dainty China Country`, 16-gore Silk Balloon, Nano Banana Pro icons/portraits, gamepad support, dialogue front-arc staging | **DONE** | [[Gemini 4 Carbon - P1.4 to P12.4 Master Plan]] |
-| **`P1.5 → P12.5`** | **NEXT CARBON CYCLE:** True 2026 visual/shader/lighting leap (SSS skin, velvet/tin PBR, volumetric fog, SSAO/SSIL), 15-min-per-act world density, optional OpenXR VR | **READY TO START** | [[Gemini 4 Carbon - P1.5 to P12.5 Master Plan]] |
-| `P1.6 → P12.6` | Post-P12.5 retail polish, voice acting / ElevenLabs pack, final certification & Steam/console packaging | **PLANNED** | *To be drafted after P12.5* |
+| `P1.4 → P12.4` | Carbon Master + Passes 1–28: viseme lip-sync, `Z/X/C` kits, Kalidah Wilds (carved chasms) & China Country, 3 live 360° vignettes, 8 PBR textures, articulated adversary rigs, zero-cutoff dialogue queue, auto-lead switching & Golden `E`/`F`/`C` controls | **DONE** | [[Gemini 4 Carbon - P1.4 to P12.4 Master Plan]] |
+| **`P1.5 → P12.5`** | **NEXT (UP NOW) — Cycle 5:** Track A 2026–2027 Visual Leap (`AgX`, `SDFGI`+`SSIL`+`SSAO`+`SSR`, `VolumetricFog`, `AreaLight3D`, full 8+ PBR/SSS/Velvet/Tin shaders), `CameraAttributesPractical` Bokeh DoF, unified 9-Act `vignette_director.gd`, gameplay HUD polish & smooth walk-to-mark staging | **READY TO START** | [[Gemini 4 Carbon - P1.5 to P12.5 Master Plan]] |
+| `P1.6 → P12.6` | **Cycle 6:** Track B Sculpted `.glb` Hero Characters & Creatures from 15 turnaround sheets (`hero_visual_loader.gd`), `SpringBoneSimulator3D`, `LookAtModifier3D`, 2-bone Foot-IK & 5-viseme facial blend shapes | **PLANNED** | [[Hero 3D Character & Creature Pipeline (Turnaround Sheets → Sculpted .glb in Godot 4.8)]] |
+| `P1.7 → P12.7` | **Cycle 7:** Vast Rolling-Terrain Open Worlds (`Terrain3D` `450m–900m` hills & valleys), sinuous walled S-curve Yellow Brick Road (`Path3D` + Road Generator), multi-tier Winkie Iron Castle courtyard, sculpted `.glb` foliage & `100m` chunk streaming | **PLANNED** | [[Vast Open-World Terrain, Winding Yellow Brick Road & GTA-Style Cartography Map (P1.5–P12.5)]] |
+| `P1.8 → P12.8` | **Cycle 8:** GTA V-Style `[M]` Interactive World Map, Fog-of-War, `[R]` Guide Back to Yellow Brick Road GPS, rotating corner radar, diegetic firefly trails, Fast-Travel Shrines & 40-Second Rule off-road POIs across all 9 Acts | **PLANNED** | [[Vast Open-World Terrain, Winding Yellow Brick Road & GTA-Style Cartography Map (P1.5–P12.5)]] |
+| `P1.9 → P12.9` | **Cycle 9:** ElevenLabs Neural Voice Pack, adaptive orchestral score & 3D spatial Foley, Wave 3 Boss `.glb` mastery, combat hit-stop/haptics & `★ THE VELVET ROAD` (NG+) tuning | **PLANNED** | [[Multi-Cycle Carbon Roadmap (P1.5 to P12.10)]] |
+| `P1.10 → P12.10` | **Cycle 10:** Optional OpenXR VR Diorama (Quest 3 / Vision Pro), 60 FPS retail optimization, accessibility/localization & signed Gold Master release | **PLANNED** | [[Multi-Cycle Carbon Roadmap (P1.5 to P12.10)]] |
 
 ## 2026-11-29 — Vast Open-World Terrain, Winding Yellow Brick Road, Winkie Castle Courtyard & GTA-Style Cartography Blueprint (`P5.5 → P10.5`)
 - **Archived 4 Environment & Architecture References (`09 Production/Environment & World References/`)**: Saved `01_bramble_rot_pass_winding_ybr.jpg`, `02_poppy_valley_party_ybr.jpg`, `03_poppy_s_curve_walled_ybr.jpg`, and `04_winkie_iron_castle_courtyard.jpg` (multi-tier rain-slicked courtyard, central overflowing cistern well, twin gothic staircases, arched ramparts & overhead iron-chain catwalks).

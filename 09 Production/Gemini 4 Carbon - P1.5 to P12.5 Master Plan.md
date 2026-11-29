@@ -14,6 +14,15 @@ updated: 2026-11-29
 
 # *Oz: The Road Home* — Gemini 4 Carbon Master Plan (`P1.5 → P12.5`)
 
+> [!NOTE] **Multi-Cycle Quality-First Cadence (`P1.5 → P12.10`):**
+> To prioritize unhurried AAA craftsmanship over cramming everything into one run, the grand 2026–2027 vision below is now staged cleanly across **6 sequential Major Carbon Cycles** in [[Multi-Cycle Carbon Roadmap (P1.5 to P12.10)]]:
+> - **`P1.5 → P12.5` (Cycle 5 — UP NEXT):** Track A 2026–2027 Lighting (`AgX`, `SDFGI`/`SSIL`/`SSAO`/`SSR`, `VolumetricFog`, `AreaLight3D`), full 8+ PBR/SSS/Velvet/Tin shaders, `CameraAttributesPractical` Bokeh DoF, unified 9-Act `vignette_director.gd`, 2026–2027 gameplay HUD polish & smooth walk-to-mark staging.
+> - **`P1.6 → P12.6` (Cycle 6):** Track B Sculpted `.glb` Hero Characters & Creatures (15 turnaround sheets), `SpringBoneSimulator3D`, `LookAtModifier3D`, 2-bone Foot-IK & 5-viseme blend shapes.
+> - **`P1.7 → P12.7` (Cycle 7):** Vast Rolling-Terrain Open Worlds (`Terrain3D`), sinuous walled S-curve YBR (`Path3D`), multi-tier Winkie Iron Castle courtyard & chunk streaming.
+> - **`P1.8 → P12.8` (Cycle 8):** GTA V-Style `[M]` Interactive World Map, `[R]` Guide Back to Yellow Brick Road GPS, rotating radar, firefly trails & 40-Second Rule off-road POIs.
+> - **`P1.9 → P12.9` (Cycle 9):** ElevenLabs Neural Voice Pack, adaptive orchestral score & Boss/Combat mastery.
+> - **`P1.10 → P12.10` (Cycle 10):** Optional OpenXR VR Diorama, 60 FPS retail optimization & signed Gold Master release.
+
 > **Core Diagnosis (Updated 2026-11-29 after Post-`P12.4` Polish Passes 1–28):**
 > Across 28 intensive playtest polish passes, we have already established a rock-solid playable foundation: symmetrical 16:9 cinema-safe GUI & universal Party Medallion Wheel, 8 custom seamless PBR textures, genuinely carved-out underground Kalidah chasms (450+ MultiMesh granite rocks + 22m 4-tier sculpted gloomy pit), articulated hip+knee / 8-leg adversary locomotion, 3 live Spyro-style 360° action vignettes, universal zero-occlusion front-facing dialogue staging, non-interrupting FIFO dialogue queueing, auto-trigger approach dialogue, contextual auto-lead switching, and character-consistent `E` / `F` / `C` controls.
 >
