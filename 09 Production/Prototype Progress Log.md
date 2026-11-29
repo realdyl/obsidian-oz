@@ -27,6 +27,15 @@ Living log for Godot `oz/` vs this vault. Agents append dated bullets; do not de
 | **`P1.5 → P12.5`** | **NEXT CARBON CYCLE:** True 2026 visual/shader/lighting leap (SSS skin, velvet/tin PBR, volumetric fog, SSAO/SSIL), 15-min-per-act world density, optional OpenXR VR | **READY TO START** | [[Gemini 4 Carbon - P1.5 to P12.5 Master Plan]] |
 | `P1.6 → P12.6` | Post-P12.5 retail polish, voice acting / ElevenLabs pack, final certification & Steam/console packaging | **PLANNED** | *To be drafted after P12.5* |
 
+## 2026-11-29 — Post-P12.4 Playtest Polish Pass 28: Global Non-Interrupting Dialogue Queueing, Tin Man `F`-Only Axe Chopping & Glinda Dorothy Auto-Lead `[C]`
+- **Global Zero-Interruption Dialogue Queueing (`oz/systems/dialogue_ui.gd`, `oz/regions/wilds/kalidah_wilds.gd`)**:
+  - Fixed the root cause of dialogue interruption when a timed vignette/narration line (`hold > 0.0`) arrived while an interactive `say_line()` (`_current_hold == 0.0`) was still speaking or typing — `DialogueUI.say()` now queues timed lines behind BOTH active timed narrations AND active `say_line()` lines, and `_process()` seamlessly pops the queue the moment the active line finishes speaking!
+  - Updated `_fell_pine_bridge()`'s `"TIMBER!"` line to timed `dui.say(..., 2.6)` so it plays to completion before smoothly advancing into the 360° log-crossing vignette line (`"Steady now — single file across the fallen pine!"`).
+- **Character-Consistent Action Controls (`oz/regions/wilds/kalidah_wilds.gd`, `oz/regions/quadling/glinda_court.gd`)**:
+  - **Kalidah Wilds Chasm 2**: Removed `E` from pine chopping — Tin Man now uses **`F` ONLY** (his standard axe key) for all 3 strikes, with all dialogue, prompts, objectives, and world badges updated accordingly.
+  - **Glinda's Court**: Verified Dorothy's 3× heel-click uses **`C`** (`Silver Heel-Click`, never `E`) and added automatic `Party.set_leader(&"dorothy")` when Glinda's dialogue ends or when stepping onto the Road Home pad.
+- **Verification**: All 5 Godot 4.8 headless QA suites (`smoke_check.gd`, `kansas_sim.gd`, `play_sim.gd`, `act34_sim.gd`, `retail_p3_sim.gd`) passed with `exit 0`.
+
 ## 2026-11-29 — Post-P12.4 Playtest Polish Pass 27: Chasm Auto-Lead Switching (Lion & Tin Man) + Reliable `E` & `F` Pine Chopping
 - **Auto-Switch Lead After Both Kalidah Chasm Dialogues (`oz/regions/wilds/kalidah_wilds.gd`)**:
   - After Chasm 1 (Jagged Rocks) counsel finishes, `Party.set_leader(&"lion")` automatically switches control to the **Cowardly Lion** so the player can press `E` immediately to leap across.
