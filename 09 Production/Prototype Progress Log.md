@@ -27,6 +27,14 @@ Living log for Godot `oz/` vs this vault. Agents append dated bullets; do not de
 | **`P1.5 → P12.5`** | **NEXT CARBON CYCLE:** True 2026 visual/shader/lighting leap (SSS skin, velvet/tin PBR, volumetric fog, SSAO/SSIL), 15-min-per-act world density, optional OpenXR VR | **READY TO START** | [[Gemini 4 Carbon - P1.5 to P12.5 Master Plan]] |
 | `P1.6 → P12.6` | Post-P12.5 retail polish, voice acting / ElevenLabs pack, final certification & Steam/console packaging | **PLANNED** | *To be drafted after P12.5* |
 
+## 2026-11-28 — Post-P12.4 Playtest Polish Pass 7: Fix `E`-Key Debugger Crash (`bool(null)`) & Beautified Tin Man `Z`/`C` Oil-Slick Slide
+
+- **Fixed `E`-Key Debugger Break ("Code Mode") Across All Levels (`systems/dialogue_ui.gd`, `player_controller.gd`, `kansas_controller.gd`):**
+  - Diagnosed the exact runtime error via live `Input.action_press("interact")` simulation: `bool(dui_p.get("visible"))` threw `Invalid call. Nonexistent 'bool' constructor.` whenever `E` was pressed (e.g. collecting Whimsies on Homecoming, Poppy Field, etc.), causing Godot to jump into Script Editor.
+  - Added typed `DialogueUI.is_showing() -> bool` and replaced `bool(.get("visible"))` in both `player_controller.gd` and `kansas_controller.gd` — verified zero errors across simulated `E` presses.
+- **Beautified Tin Man Oil-Slick Slide (`systems/combat_fx.gd`, `actors/companions/tinman.gd`):**
+  - Upgraded Tin Man's `Z`/`X` → `Oil-Slick Slide` → `C` superpower with `CombatFx.oil_slick_trail()` (5 glossy iridescent amber-obsidian oil puddles with rainbow-gold/cyan specular swirl rings lasting `5.2s`, plus 14 ballistic spraying amber oil droplets, flourish animation, `18.5 m/s` skate surge, `"✦ SLIPPED!"` enemy bind + 12 damage, vase shatter, and multi-whimsy glide collection).
+
 ## 2026-11-28 — Post-P12.4 Playtest Polish Pass 6: Full-Party Dialogue Stillness, Natural Pouring Hourglass Sand, Smooth Spike-Free Hot-Air Balloon & Zero-Crash Whimsy `E` Collection
 
 - **Full-Party Dialogue Stillness (`player_controller.gd`, `kansas_controller.gd`, `scarecrow.gd`, `tinman.gd`, `lion.gd`, `toto_companion.gd`):**
