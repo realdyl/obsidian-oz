@@ -27,6 +27,13 @@ Living log for Godot `oz/` vs this vault. Agents append dated bullets; do not de
 | **`P1.5 → P12.5`** | **NEXT CARBON CYCLE:** True 2026 visual/shader/lighting leap (SSS skin, velvet/tin PBR, volumetric fog, SSAO/SSIL), 15-min-per-act world density, optional OpenXR VR | **READY TO START** | [[Gemini 4 Carbon - P1.5 to P12.5 Master Plan]] |
 | `P1.6 → P12.6` | Post-P12.5 retail polish, voice acting / ElevenLabs pack, final certification & Steam/console packaging | **PLANNED** | *To be drafted after P12.5* |
 
+## 2026-11-29 — Post-P12.4 Playtest Polish Pass 15: Symmetrical 16:9 Dialogue/HUD Margins & Toto Ground-Only Bark Vase Shatter
+
+- **Symmetrical 16:9 Margins (`ui/play_hud.tscn`, `systems/dialogue_ui.gd`):**
+  - Aligned `ObjectivePanel` (`offset_top = 38.0`) and `DialogueUI` (`offset_bottom = -46.0`, accounting for its `9px` ornate outer frame) so both cards sit with identical clean breathing room strictly inside the 28px cinema frame.
+- **Toto Ground-Only Direct Bark Vase Shatter (`actors/companions/toto_companion.gd`):**
+  - Blocked `_do_bark()` from shattering a vase whenever Toto is standing on top of it (`global_position.y - vp.y >= 0.25` and `d_v < 1.15`), requiring Toto to face and bark directly at the vase from the ground.
+
 ## 2026-11-29 — Post-P12.4 Playtest Polish Pass 14: Toto Sonic Bark Shatters Vases Across All Levels
 
 - **Toto Sonic Bark Shatters Vases (`actors/companions/toto_companion.gd`):**
