@@ -27,6 +27,13 @@ Living log for Godot `oz/` vs this vault. Agents append dated bullets; do not de
 | **`P1.5 → P12.5`** | **NEXT CARBON CYCLE:** True 2026 visual/shader/lighting leap (SSS skin, velvet/tin PBR, volumetric fog, SSAO/SSIL), 15-min-per-act world density, optional OpenXR VR | **READY TO START** | [[Gemini 4 Carbon - P1.5 to P12.5 Master Plan]] |
 | `P1.6 → P12.6` | Post-P12.5 retail polish, voice acting / ElevenLabs pack, final certification & Steam/console packaging | **PLANNED** | *To be drafted after P12.5* |
 
+## 2026-11-29 — Post-P12.4 Playtest Polish Pass 21: Baum Ch. 7 Jagged-Rock Ditch (Kalidah Chasm 1) & Poppy Field 360° Scarecrow/Tin Man Lion-Lift Vignette
+
+- **Book-Accurate Jagged Rocks Filling Chasm 1 (`regions/wilds/kalidah_wilds.gd`):**
+  - Sculpted a dense bed of 54+ multi-faceted jagged obsidian-granite rock teeth, tilted boulders, and stepped craggy cliff ledges filling the entire Chasm 1 ditch — with 26 hero crag spires packed directly beneath the Yellow Brick Road gap rising up to `y = -0.25` below the rim so Baum Ch. 7's *"big, jagged rocks at the bottom"* are immediately unmistakable.
+- **Poppy Field 360° Scarecrow & Tin Man Lion-Lift Vignette (`regions/poppy/poppy_road.gd`):**
+  - Eliminated the jagged gravity-fighting Lion fling onto the cart by pausing physics during the lift and choreographing a smooth Spyro-style 360° orbiting vignette (`LionLoadActionCam` + cinema letterbox): Scarecrow & Tin Man walk up on either side of the sleeping Lion, bend down together, smoothly hoist him up, carry him over to the wooden Mice Cart bed, and lay him gently on the planks before returning control to the player to manually haul him south to clear air.
+
 ## 2026-11-29 — Post-P12.4 Playtest Polish Pass 20: Universal Unobstructed Dialogue Staging, Lion-Lead Mane-Ride Leap & Tin Man Chasm 2 Counsel + 360° Log-Crossing Vignette
 
 - **Universal Zero-Occlusion Dialogue Staging (`systems/party_manager.gd`):**
