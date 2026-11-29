@@ -27,6 +27,14 @@ Living log for Godot `oz/` vs this vault. Agents append dated bullets; do not de
 | **`P1.5 → P12.5`** | **NEXT CARBON CYCLE:** True 2026 visual/shader/lighting leap (SSS skin, velvet/tin PBR, volumetric fog, SSAO/SSIL), 15-min-per-act world density, optional OpenXR VR | **READY TO START** | [[Gemini 4 Carbon - P1.5 to P12.5 Master Plan]] |
 | `P1.6 → P12.6` | Post-P12.5 retail polish, voice acting / ElevenLabs pack, final certification & Steam/console packaging | **PLANNED** | *To be drafted after P12.5* |
 
+## 2026-11-29 — Post-P12.4 Playtest Polish Pass 16: Natural Party Personal-Space Separation & Unified Gameplay/Dialogue Frame Margins
+
+- **Natural Party Formation & Zero-Clipping Personal Space (`systems/locomotion_util.gd`, `player_controller.gd`, `scarecrow.gd`, `tinman.gd`, `lion.gd`, `toto_companion.gd`, `party_manager.gd`):**
+  - Added staggered per-character formation slots (`Locomotion.party_formation_slot`) behind/flanking the active Lead so Dorothy, Scarecrow, Tin Man, Lion, and Toto each stand their own ground instead of converging onto the same point.
+  - Added universal personal-space separation (`Locomotion.apply_party_separation`) with generous per-character radii (`0.84m` humanoids, `1.02m` Lion, `0.56m` Toto) plus wall-safe hard-overlap depenetration so no playable characters ever clip inside one another, and widened `_stage_party_for_dialogue()` arc radius (`3.65m`, `118°` span).
+- **Unified Top-Left Objective & Bottom-Center Dialogue Padding (`ui/play_hud.tscn`, `ui/play_hud.gd`, `systems/dialogue_ui.gd`):**
+  - Synced `ObjectivePanel` (`10px` below visible top edge) and `DialogueUI` (`46px` / `37px` outer ornate frame above visible bottom edge) dynamically to `DialogueUI`'s live cinema letterbox bars so both cards keep the exact same visual margin from the visible screen edge in both regular gameplay and dialogue.
+
 ## 2026-11-29 — Post-P12.4 Playtest Polish Pass 15: Symmetrical 16:9 Dialogue/HUD Margins & Toto Ground-Only Bark Vase Shatter
 
 - **Symmetrical 16:9 Margins (`ui/play_hud.tscn`, `systems/dialogue_ui.gd`):**
