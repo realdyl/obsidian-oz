@@ -17,7 +17,7 @@ updated: 2026-11-29
 > **Core Diagnosis (Updated 2026-11-29 after Post-`P12.4` Polish Passes 1–28):**
 > Across 28 intensive playtest polish passes, we have already established a rock-solid playable foundation: symmetrical 16:9 cinema-safe GUI & universal Party Medallion Wheel, 8 custom seamless PBR textures, genuinely carved-out underground Kalidah chasms (450+ MultiMesh granite rocks + 22m 4-tier sculpted gloomy pit), articulated hip+knee / 8-leg adversary locomotion, 3 live Spyro-style 360° action vignettes, universal zero-occlusion front-facing dialogue staging, non-interrupting FIFO dialogue queueing, auto-trigger approach dialogue, contextual auto-lead switching, and character-consistent `E` / `F` / `C` controls.
 >
-> **Mission of `P1.5 → P12.5`:** Elevate **everything we have built AND the full planned scope** from strong indie 3D to **True 2026 AA/AAA Stylized Dark-Fairytale Fidelity** (think *Alice: Madness Returns* × *Spyro Reignited* remastered in 2026 on Godot 4.8 Forward+ Metal) — deepening PBR materiality, volumetric atmosphere, limb/cloth dexterity, smooth cinematic staging, combat & interaction juice, vivid 2026 GUI polish, 15-minute-per-act world density, and optional **OpenXR VR**.
+> **Mission of `P1.5 → P12.5`:** Elevate **everything we have built AND the full planned scope** from strong indie 3D to **True 2026–2027 AA/AAA Stylized Dark-Fairytale Fidelity** — benchmarked directly against *GTA VI* (RAGE 9), *GTA V Enhanced*, and *Fortnite* (UE5.5+ Stylized AAA) and translated to **Godot 4.8 Forward+ Metal** (see full deep-research blueprint in [[2026-2027 AAA Visual & GUI Benchmark (GTA VI, GTA V, Fortnite → Godot 4.8)]]). Focus squarely on **eliminating blocky primitive geometry** (Track A in-engine shaders/lighting/terrain/DoF + Track B sculpted `.glb` characters & props), **character & object visual depth**, **cinematic 360° vignette & gameplay HUD polish**, 15-minute-per-act world density, and optional **OpenXR VR**.
 
 ---
 
@@ -103,11 +103,13 @@ Godot 4.8 ships with native **`OpenXR` (`XRServer`, `XROrigin3D`, `XRCamera3D`, 
 
 ## 6. Phase Execution Order (`P1.5 → P12.5`)
 
-- **P1.5**: Full 8+ Custom PBR Material Pipeline & 2026 Shaders (Wire all 8 seamless textures + normal/roughness maps, Velvet Fresnel, Skin SSS, Brushed Tin, Triplanar YBR Cobblestone & Carved Chasm Wet Slate).
-- **P2.5**: Godot 4.8 Forward+ Lighting & Atmosphere Overhaul (Volumetric Fog + Chasm Mist Shafts, God-Rays, SSAO, SSIL, ACES Tonemap, Regional Color-Grading LUTs).
-- **P3.5**: Smooth Seamless Character Geometry & Dexterity (`SurfaceTool` lofted limbs/torsos, 2-bone Foot-IK across all 5 party members & adversaries, Dynamic Eye-Look-At, Cloth/Hair/Ear/Straw Secondary Motion, Smooth Walk-to-Mark Dialogue Staging).
+*(Full technical specifications & GTA VI / GTA V / Fortnite → Godot 4.8 mappings live in [[2026-2027 AAA Visual & GUI Benchmark (GTA VI, GTA V, Fortnite → Godot 4.8)]].)*
+
+- **P1.5**: Full 8+ Custom PBR Material Pipeline & Non-Blocky Ground (`Terrain3D` / displaced heightmaps, `Decal` weathering/puddles/cracks, normal/roughness/ORM maps, Velvet Fresnel, Skin SSS, Brushed Tin, Stylized Rim-Light & Triplanar YBR/Chasm Shaders).
+- **P2.5**: Godot 4.8 Forward+ Metal 2026–2027 Lighting Overhaul (`AgX` Tonemapper, `SDFGI` + `SSIL` + `SSAO` + `SSR`, `VolumetricFog` + localized `FogVolumes` in Chasm 2 / Poppy / Emerald, `AreaLight3D` windows/arches, Regional Color-Grading LUTs).
+- **P3.5**: Non-Blocky Hero Characters & Living Dexterity (Track B Sculpted `.glb` Character Pipeline with procedural fallback + `SurfaceTool` lofted upgrades, native Godot **`SpringBoneSimulator3D`** cloth/braid/mane/ear physics, **`LookAtModifier3D`** gaze tracking, 2-bone Foot-IK, Smooth Walk-to-Mark Dialogue Staging).
 - **P4.5**: Combat Feel, Controls & Juice Pass (Golden `E`/`F`/`C` Control Audit, Directional Hit-Stop, Weapon Arc Trails, Parry Sparks, Pine-Chop Wood Chips, Multi-Whimsy Combo Popups, DualSense/Xbox/Switch Rumble Haptics).
-- **P5.5**: Vivid 2026 GUI Polish (Animated Gold-Leaf Medallion Sheen, Auto-Lead Swap Pulse & Gilded Callout Banner, Dynamic PS5/Xbox/Switch/KB Glyph Auto-Swap, Grimoire Page-Turn & Live Particle Embers).
-- **P6.5 → P10.5**: 15-Minute Deep Level Expansion, Unified `vignette_director.gd` (Upgrading the 3 live vignettes + adding all 9 Act set-pieces), & World Density across `L1` through `L7` (including River Raft in `L3a` and Hammer-Heads in `L6b`).
+- **P5.5**: 2026–2027 Gameplay HUD & Cinematic Vignette Polish (**`CameraAttributesPractical` Physical Bokeh Depth-of-Field** + lens breathing in dialogue/vignettes, GTA-inspired smooth camera glide & gold medallion pulse on Auto-Lead Swap, shader-driven HUD sheen, Dynamic PS5/Xbox/Switch/KB Glyph Auto-Swap, world-space diegetic beacons).
+- **P6.5 → P10.5**: 15-Minute Deep Level Expansion, Sculpted `.glb` Organic Foliage/Props (zero cone-stack trees!), Unified `vignette_director.gd` (Upgrading the 3 live vignettes + adding all 9 Act set-pieces), & World Density across `L1` through `L7` (including River Raft in `L3a` and Hammer-Heads in `L6b`).
 - **P11.5**: Optional OpenXR VR Diorama Rig (`systems/vr_manager.gd`) with automatic desktop fallback.
-- **P12.5**: Full 5-Suite + VR/Controller Headless QA, 60 FPS Performance Profiling, Obsidian Sync & Signed Release.
+- **P12.5**: Full 5-Suite + VR/Controller Headless QA, 60 FPS Apple Silicon Metal Profiling, Obsidian Sync & Signed Release.
